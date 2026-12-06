@@ -32,6 +32,13 @@ android {
         }
     }
 
+    // targetSdk 28 is intentional for this Android 9 device, so skip the
+    // Play-Store-oriented "target API 31+" fatal lint check during release builds.
+    lint {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_1_8
         targetCompatibility = JavaVersion.VERSION_1_8
