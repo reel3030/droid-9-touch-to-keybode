@@ -1,0 +1,2394 @@
+<resources>
+    <string name="app_name" translatable="false">Key Mapper</string>
+    <string name="slogan">Unleash your keys!</string>
+
+    <string name="accessibility_service_explanation">Key Mapper requires the use of an accessibility service so that it can detect and change what your button presses do while you are outside of the app. Your key maps will only work once you have enabled the accessibility service. It must also be turned on to create a trigger and test actions.</string>
+    <string name="selection_count"> selected</string>
+    <string name="ime_service_label" translatable="false">Key Mapper Input Method</string>
+    <string name="enable">Enable</string>
+    <string name="shrug" translatable="false">¯\\_(ツ)_/¯</string>
+    <string name="recyclerview_placeholder">¯\\_(ツ)_/¯\n\nNothing here!</string>
+    <string name="choose_action_warning_requires_root">Requires root</string>
+    <string name="no_actions">No actions</string>
+    <string name="no_trigger">No trigger</string>
+    <string name="middot" translatable="false">•</string>
+    <string name="unknown_device_name">Unknown device name</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="follow_system">Follow system</string>
+    <string name="this_device">This Android device</string>
+    <string name="any_device">Any input device</string>
+    <string name="slider_default">Default</string>
+    <string name="button_enable_accessibility_service">Enable accessibility service</string>
+    <string name="button_restart_accessibility_service">Restart accessibility service</string>
+    <string name="share_backup">Share</string>
+    <string name="app_list_empty">Nothing here!</string>
+    <string name="ui_element_list_empty">Key Mapper did not detect any interactions. Try showing additional elements.</string>
+    <string name="stop_repeating_dot_dot_dot">Stop repeating when…</string>
+    <string name="stop_repeating_when_trigger_released">Trigger is released</string>
+    <string name="stop_repeating_trigger_pressed_again">Trigger is pressed again</string>
+    <string name="stop_repeating_limit_reached">Limit reached</string>
+
+    <string name="stop_holding_down_when_trigger_released">Trigger is released</string>
+    <string name="stop_holding_down_trigger_pressed_again">Trigger is pressed again</string>
+
+    <string name="show_hidden_apps">Show hidden apps</string>
+    <string name="modifiers">Modifiers</string>
+    <string name="chip_play_store" translatable="false">Play Store</string>
+    <string name="chip_fdroid" translatable="false">F-Droid</string>
+    <string name="chip_github" translatable="false">GitHub</string>
+    <string name="tap_coordinate_screenshot_message">IMPORTANT!!! These coordinates are only correct when your display is in the same orientation as the screenshot! This action will cancel any touches or gestures you are doing on the screen.\n\nIf you need help finding the coordinates of a point on your screen take a screenshot and then tap on the screenshot where you want this action to press.</string>
+    <string name="pinch_screen_x_y_note">Note: When using \"pinch in\" X and Y are the END coordinates, when using \"pinch out\" X and Y are the START coordinates.</string>
+    <string name="tap_actions_to_fix">Tap actions to fix!</string>
+    <string name="tap_constraints_to_fix">Tap constraints to fix!</string>
+    <string name="shortcut_label_action">Perform actions</string>
+    <string name="hold_down_until_trigger_is_dot_dot_dot">Hold down until trigger is…</string>
+    <string name="from_no_device">No device</string>
+    <string name="intent_extras_recycler_view_placeholder">¯\\_(ツ)_/¯\n\nNo extras!</string>
+    <string name="content_description_done_configuring_key_event">Done configuring key event action</string>
+    <string name="content_description_done_configuring_coordinate">Done picking coordinate</string>
+    <string name="clip_key_mapper_log">Key Mapper log</string>
+
+    <string name="whats_new">What\'s New</string>
+    <string name="whats_new_version_badge">Version %1$s</string>
+    <string name="whats_new_section_new">New</string>
+    <string name="whats_new_section_improved">Improved</string>
+    <string name="whats_new_section_fixed">Fixed</string>
+    <string name="whats_new_view_changelog_button">View full changelog</string>
+    <string name="whats_new_support_prompt">Feeling generous? Support development of more free features below\u00A0❤️</string>
+    <string name="whats_new_support_thank_you">Thank you for supporting Key\u00A0Mapper\u00A0❤️</string>
+    <string name="caption_action_type_sound">You can either use a system ringtone or select a custom sound file.\n\nThe custom sound file will be copied to Key Mapper\'s private data folder, which means your actions will still work even if the file is moved or deleted. It will also be included in backups with your key maps in the zip file.
+    You can delete saved sound files in the settings.</string>
+
+    <string name="caption_no_paired_bt_devices">Can\'t find any paired devices. Is Bluetooth turned on?</string>
+    <string name="create_key_map_shortcut_footer">Tap a key map to use as a shortcut.</string>
+    <string name="create_key_map_shortcut_app_title">Create key map shortcut</string>
+
+    <string name="switch_enabled">Enabled</string>
+    <string name="switch_disabled">Disabled</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="config_key_map_name_placeholder">(no name)</string>
+    <string name="config_key_map_edit_name">Edit key map name</string>
+    <string name="config_key_map_save_name">Save key map name</string>
+    <string name="config_key_map_enabled_tooltip">Key map enabled</string>
+    <string name="config_key_map_disabled_tooltip">Key map disabled</string>
+
+    <string name="reset">Reset</string>
+    <string name="enable_device_admin_message">Once you have enabled the device admin, you must DEACTIVATE it if you want to uninstall Key Mapper.</string>
+
+    <string name="action_title_wait_ms">Wait %sms</string>
+    <string name="action_title_wait_secs">Wait %ss</string>
+    <string name="action_chip_delay_ms">%sms</string>
+    <string name="action_chip_delay_secs">%ss</string>
+    <string name="action_chip_repeat">Repeat</string>
+    <string name="action_chip_repeat_limit">Repeat %dx</string>
+    <string name="action_chip_toggle_repeat">Toggle repeat</string>
+    <string name="action_chip_hold">Hold</string>
+    <string name="action_chip_toggle_hold">Toggle hold</string>
+    <string name="action_chip_hold_repeat">Hold &amp; repeat</string>
+    <string name="action_chip_hold_repeat_limit">Hold &amp; repeat %dx</string>
+    <string name="action_chip_toggle_hold_repeat">Toggle hold &amp; repeat</string>
+
+    <string name="action_title_intent_start_activity">Start activity: %s</string>
+    <string name="action_title_intent_start_service">Start service: %s</string>
+    <string name="action_title_intent_send_broadcast">Send broadcast: %s</string>
+
+    <string name="clipboard_label_keymap_uid">Key map id</string>
+
+    <string name="trigger_error_dnd_access_denied">Permission required to work properly in Do Not Disturb mode!</string>
+    <string name="trigger_error_cant_detect_in_phone_call">This trigger won\'t work while ringing or in a phone call!</string>
+    <string name="trigger_error_cant_detect_in_phone_call_explanation">Android doesn\'t let accessibility services detect volume button presses while your phone is ringing or it is in a phone call but it does let input method services detect them. Therefore, you must use the Key Mapper Input Method if you want this trigger to work.</string>
+    <string name="trigger_error_gesture_stroke_count_too_high">Too many fingers to perform gesture due to android limitations.</string>
+    <string name="trigger_error_gesture_duration_too_high">Gesture duration is too high due to android limitations.</string>
+    <string name="trigger_error_dpad_ime_not_selected">You must be using the Key Mapper Input Method for DPAD triggers to work!</string>
+    <string name="trigger_error_system_bridge_unsupported">Expert Mode is unsupported on this Android version</string>
+    <string name="trigger_error_system_bridge_disconnected">Expert Mode not started!</string>
+    <string name="trigger_error_evdev_device_not_found">Trigger device not connected!</string>
+    <string name="trigger_error_migrate_screen_off_key_map">Migrate this screen off trigger</string>
+
+    <string name="home_error_is_battery_optimised">Disable battery optimization.</string>
+    <string name="home_error_key_maps_paused">Your key maps are paused!</string>
+    <string name="home_error_key_maps_paused_button">Unpause</string>
+    <string name="home_error_accessibility_service_is_disabled">The accessibility service needs to be turned on for your key maps to work!</string>
+    <string name="home_error_accessibility_service_is_crashed">Your phone killed Key Mapper when it was in the background or it crashed!</string>
+    <string name="home_success_accessibility_service_is_enabled">The accessibility service is enabled! Your key maps should work.</string>
+    <string name="home_error_logging_enabled">Extra logging is turned on! Turn this off if you aren\'t trying to fix an issue.</string>
+    <string name="home_error_logging_enabled_button">Turn off</string>
+    <string name="home_error_notification_permission">Turn on notifications for better on-screen messages, more actions and service updates.</string>
+
+    <string name="title_about">About</string>
+    <!--  Action descriptions  -->
+    <string name="description_open_app">Open %s</string>
+    <string name="description_text_block">Type \'%s\'</string>
+    <string name="description_keyevent">Input %s%s</string>
+    <string name="description_keyevent_from_device">Input %s%s from %s</string>
+    <string name="description_url">Open %s</string>
+    <string name="description_tap_coordinate_default">Tap screen (%d, %d)</string>
+    <string name="description_tap_coordinate_with_description">Tap screen (%s)</string>
+    <string name="description_swipe_coordinate_default">Swipe with %d finger(s) from (%d,%d) to (%d,%d) in %dms</string>
+    <string name="description_swipe_coordinate_with_description">Swipe with %d finger(s) from (%d,%d) to (%d,%d) in %dms (%s)</string>
+    <string name="description_pinch_coordinate_default">%1$s with %2$d finger(s) on (%3$d,%4$d) with a pinch distance of %5$dpx in %6$dms</string>
+    <string name="description_pinch_coordinate_with_description">%1$s with %2$d finger(s) on (%3$d,%4$d) with a pinch distance of %5$dpx in %6$dms (%7$s)</string>
+    <string name="description_phone_call">Call %s</string>
+    <string name="description_sound">Play sound: %s</string>
+    <string name="description_sound_unknown">Play unknown sound</string>
+    <!--  Action descriptions  -->
+
+    <!--  Headers  -->
+    <string name="option_list_header">Options:</string>
+    <string name="action_list_header">Actions:</string>
+    <string name="trigger_header">Trigger: </string>
+    <string name="trigger_header_none">None</string>
+    <string name="constraint_list_header">Constraints:</string>
+    <string name="fingerprint_gesture_up">Swipe up</string>
+    <string name="fingerprint_gesture_down">Swipe down</string>
+    <string name="fingerprint_gesture_left">Swipe left</string>
+    <string name="fingerprint_gesture_right">Swipe right</string>
+    <string name="header_intent_extras">Extras</string>
+    <!--  Headers  -->
+
+    <!--  Hints  -->
+    <string name="hint_coordinate_x" translatable="false">X</string>
+    <string name="hint_coordinate_y" translatable="false">Y</string>
+    <string name="hint_coordinate_x_start">Start X</string>
+    <string name="hint_coordinate_y_start">Start Y</string>
+    <string name="hint_coordinate_x_end">End X</string>
+    <string name="hint_coordinate_y_end">End Y</string>
+    <string name="hint_coordinate_distance">Pinch distance (px)</string>
+    <string name="hint_coordinate_pinch_type">Pinch type</string>
+    <string name="hint_coordinate_type_pinch_in">Pinch in</string>
+    <string name="hint_coordinate_type_pinch_out">Pinch out</string>
+    <string name="hint_keycode">Key code</string>
+    <string name="hint_from_device">From device</string>
+    <string name="hint_shortcut_name">Shortcut name</string>
+    <string name="hint_tap_coordinate_title">Coordinate description (optional)</string>
+    <string name="hint_create_text_action">Text to input</string>
+    <string name="hint_create_url_action">Url to open</string>
+    <string name="hint_create_phone_call_action">Phone number to call</string>
+    <string name="hint_create_sms_action_number">Phone number to send SMS</string>
+    <string name="hint_create_sms_action_message">Message to send</string>
+
+    <string name="hint_intent_action">Action</string>
+    <string name="hint_intent_categories">Categories</string>
+    <string name="hint_intent_data">Data</string>
+    <string name="hint_intent_package">Package</string>
+    <string name="hint_intent_class">Class</string>
+    <string name="hint_intent_extra_name">Name</string>
+    <string name="hint_intent_extra_value_with_type">Value (%s)</string>
+    <string name="hint_intent_description">Description for Key Mapper (required)</string>
+    <string name="hint_intent_flags">Flags</string>
+    <string name="hint_sound_file_description">Sound file description</string>
+    <string name="hint_wifi_ssid">WiFi network SSID</string>
+    <!--  Hints  -->
+
+    <!--  Radio buttons  -->
+    <string name="radio_button_parallel">Press together</string>
+    <string name="radio_button_sequence">Press in sequence</string>
+    <string name="radio_button_and">AND</string>
+    <string name="radio_button_or">OR</string>
+    <string name="radio_button_short_press">Short press</string>
+    <string name="radio_button_long_press">Long press</string>
+    <string name="radio_button_double_press">Double press</string>
+    <string name="radio_button_short">Short</string>
+    <string name="radio_button_long">Long </string>
+    <string name="radio_button_double">Double</string>
+    <string name="radio_button_intent_extra_value_true">True</string>
+    <string name="radio_button_intent_extra_value_false">False</string>
+    <string name="radio_button_intent_target_activity">Activity</string>
+    <string name="radio_button_intent_target_service">Service</string>
+    <string name="radio_button_intent_target_broadcast_receiver">Broadcast receiver</string>
+    <!--  Radio buttons  -->
+
+    <!--  Tabs  -->
+    <string name="tab_trigger_and_actions">Trigger and actions</string>
+    <string name="tab_constraints_and_more">Constraints and more</string>
+    <string name="tab_trigger">Trigger</string>
+    <string name="tab_actions">Actions</string>
+    <string name="tab_constraints">Constraints</string>
+    <string name="tab_options">Options</string>
+    <!--  Tabs  -->
+
+    <!--  Navigation argument ids  -->
+    <!--  Navigation argument ids  -->
+
+    <!--  Toasts  -->
+    <string name="toast_chose_keyboard">Chose %s</string>
+    <string name="toast_backup_successful">Back up successful!</string>
+    <string name="toast_backup_failed">Back up failed!</string>
+    <string name="toast_restore_successful">Restore successful!</string>
+    <string name="toast_restore_failed">Restore failed!</string>
+    <string name="toast_automatic_backup_successful">Automatic back up successful!</string>
+    <string name="toast_automatic_backup_failed">Automatic back up failed!</string>
+    <string name="toast_screenshot_taken">Screenshot taken</string>
+    <string name="toast_incorrect_screenshot_resolution">Screenshot doesn\'t have the same aspect ratio as this device\'s screen!</string>
+    <string name="toast_copied_keymap_uid_to_clipboard">Copied key map UUID to clipboard</string>
+    <string name="toast_triggered_keymap">You\'ve triggered a key map</string>
+    <string name="toast_copied_log">Copied log</string>
+    <string name="toast_no_sound_files">You have saved no sound files!</string>
+    <string name="toast_granted_itself_write_secure_settings_with_shizuku">Key Mapper has used Shizuku to grant itself WRITE_SECURE_SETTINGS permission</string>
+    <string name="toast_granted_itself_write_secure_settings_with_root">Key Mapper has used Root to grant itself WRITE_SECURE_SETTINGS permission</string>
+    <string name="toast_microphone_muted">Microphone muted</string>
+    <string name="toast_microphone_unmuted">Microphone unmuted</string>
+    <!--  Toasts  -->
+
+    <!-- Extra labels -->
+    <string name="extra_label_sequence_trigger_timeout">Sequence trigger timeout</string>
+    <string name="extra_label_long_press_delay_timeout">Long press delay</string>
+    <string name="extra_label_double_press_delay_timeout">Double press timeout</string>
+    <string name="extra_label_repeat_delay">Delay until repeat</string>
+    <string name="extra_label_repeat_limit">Repeat limit</string>
+    <string name="extra_label_repeat_rate">Repeat every…</string>
+    <string name="extra_label_vibration_duration">Vibration duration</string>
+    <string name="extra_label_action_multiplier">How many times</string>
+    <string name="extra_label_action_multiplier_with_repeat">How many times every repeat</string>
+    <string name="extra_label_delay_before_next_action">Delay before next action</string>
+    <string name="extra_label_hold_down_duration">Hold down duration</string>
+    <string name="extra_label_swipe_duration">Swipe duration (ms)</string>
+    <string name="extra_label_swipe_finger_count">Finger count</string>
+    <string name="extra_label_swipe_select_start_end_label">Coordinates to set with screenshot</string>
+    <string name="extra_label_swipe_select_start_end_start">Start</string>
+    <string name="extra_label_swipe_select_start_end_end">End</string>
+    <string name="extra_label_pinch_duration">Pinch duration (ms)</string>
+    <string name="extra_label_pinch_finger_count">Finger count</string>
+    <!-- Extra labels -->
+
+    <!-- Constraints -->
+    <string name="constraint_app_foreground_description">%s is in foreground</string>
+    <string name="constraint_app_not_foreground_description">%s is not in foreground</string>
+    <string name="constraint_app_playing_media_description">%s is playing media</string>
+    <string name="constraint_app_not_playing_media_description">%s is not playing media</string>
+    <string name="constraint_media_playing_not_description">Media is not playing</string>
+    <string name="constraint_bt_device_connected_description">%s is connected</string>
+    <string name="constraint_bt_device_disconnected_description">%s is disconnected</string>
+    <string name="constraint_screen_on_description">Screen is on</string>
+    <string name="constraint_screen_off_description">Screen is off</string>
+    <string name="constraint_flashlight_off_description">Flashlight is off</string>
+    <string name="constraint_flashlight_on_description">Flashlight is on</string>
+    <string name="constraint_front_flashlight_off_description">Front flashlight is off</string>
+    <string name="constraint_front_flashlight_on_description">Front flashlight is on</string>
+
+    <string name="constraint_mode_and">AND</string>
+    <string name="constraint_mode_or">OR</string>
+
+    <string name="constraint_choose_app_foreground">App is open</string>
+    <string name="constraint_choose_app_not_foreground">App not open</string>
+    <string name="constraint_choose_bluetooth_device_connected">Bluetooth device is connected</string>
+    <string name="constraint_choose_bluetooth_device_disconnected">Bluetooth device is disconnected</string>
+    <string name="constraint_choose_screen_on_description">Screen is on</string>
+    <string name="constraint_choose_screen_off_description">Screen is off</string>
+    <string name="constraint_choose_orientation_0">Portrait (0°)</string>
+    <string name="constraint_choose_orientation_90">Landscape (90°)</string>
+    <string name="constraint_choose_orientation_180">Portrait (180°)</string>
+    <string name="constraint_choose_orientation_270">Landscape (270°)</string>
+    <string name="constraint_choose_orientation_portrait">Portrait (any)</string>
+    <string name="constraint_choose_orientation_landscape">Landscape (any)</string>
+    <string name="constraint_not_orientation_0">Not portrait (0°)</string>
+    <string name="constraint_not_orientation_90">Not landscape (90°)</string>
+    <string name="constraint_not_orientation_180">Not portrait (180°)</string>
+    <string name="constraint_not_orientation_270">Not landscape (270°)</string>
+    <string name="constraint_not_orientation_portrait">Not portrait (any)</string>
+    <string name="constraint_not_orientation_landscape">Not landscape (any)</string>
+    <string name="constraint_choose_screen_orientation">Screen orientation</string>
+    <string name="constraint_choose_physical_orientation">Physical orientation</string>
+    <string name="constraint_choose_physical_orientation_portrait">Physical: Portrait</string>
+    <string name="constraint_choose_physical_orientation_landscape">Physical: Landscape</string>
+    <string name="constraint_choose_physical_orientation_portrait_inverted">Physical: Portrait (upside down)</string>
+    <string name="constraint_choose_physical_orientation_landscape_inverted">Physical: Landscape (inverted)</string>
+    <string name="constraint_not_physical_orientation_portrait">Physical: Not portrait</string>
+    <string name="constraint_not_physical_orientation_landscape">Physical: Not landscape</string>
+    <string name="constraint_not_physical_orientation_portrait_inverted">Physical: Not portrait (upside down)</string>
+    <string name="constraint_not_physical_orientation_landscape_inverted">Physical: Not landscape (inverted)</string>
+    <string name="constraint_choose_display_resolution">Display resolution</string>
+    <string name="constraint_display_resolution_description">Resolution is %1$d × %2$d</string>
+    <string name="constraint_display_resolution_not_description">Resolution is not %1$d × %2$d</string>
+    <string name="constraint_display_resolution_bottom_sheet_title">Display resolution</string>
+    <string name="constraint_display_resolution_custom_chip">Custom</string>
+    <string name="constraint_display_resolution_width">Width</string>
+    <string name="constraint_display_resolution_height">Height</string>
+    <string name="constraint_choose_app_playing_media">App playing media</string>
+    <string name="constraint_choose_app_not_playing_media">App not playing media</string>
+    <string name="constraint_choose_media_playing">Media is playing</string>
+    <string name="constraint_choose_media_not_playing">No media is playing</string>
+    <string name="constraint_flashlight_on">Flashlight is on</string>
+    <string name="constraint_flashlight_off">Flashlight is off</string>
+
+    <string name="constraint_wifi_on">WiFi is on</string>
+    <string name="constraint_wifi_off">WiFi is off</string>
+    <string name="constraint_wifi_connected">Connected to a WiFi network</string>
+    <string name="constraint_wifi_disconnected">Disconnected from a WiFi network</string>
+    <string name="constraint_wifi_message_cant_list_networks">Leave it empty if any WiFi network should be matched.</string>
+    <string name="constraint_wifi_connected_description">Connected to %s WiFi</string>
+    <string name="constraint_wifi_disconnected_description">Disconnected from %s WiFi</string>
+    <string name="constraint_wifi_connected_any_description">Connected to any WiFi</string>
+    <string name="constraint_wifi_disconnected_any_description">Disconnected from any WiFi</string>
+
+    <string name="constraint_ime_chosen">Input method is chosen</string>
+    <string name="constraint_ime_chosen_description">%s is chosen</string>
+    <string name="constraint_ime_not_chosen">Input method is not chosen</string>
+    <string name="constraint_ime_not_chosen_description">%s is not chosen</string>
+
+    <string name="constraint_keyboard_showing">Keyboard is showing</string>
+    <string name="constraint_keyboard_showing_description">On-screen keyboard is visible</string>
+    <string name="constraint_keyboard_not_showing">Keyboard is not showing</string>
+    <string name="constraint_keyboard_not_showing_description">On-screen keyboard is hidden</string>
+
+    <string name="constraint_device_is_locked">Device is locked</string>
+    <string name="constraint_device_is_unlocked">Device is unlocked</string>
+    <string name="constraint_lock_screen_showing">Lock screen is showing</string>
+    <string name="constraint_lock_screen_not_showing">Lock screen is not showing</string>
+
+    <string name="constraint_in_phone_call">In phone call</string>
+    <string name="constraint_in_phone_call_not">Ringing or not in call</string>
+    <string name="constraint_not_in_phone_call">Not in phone call</string>
+    <string name="constraint_not_in_phone_call_not">Ringing or in call</string>
+    <string name="constraint_phone_ringing">Phone ringing</string>
+    <string name="constraint_phone_not_ringing">Not ringing</string>
+    <string name="constraint_ringer_mode_normal">Ringer mode: Ring</string>
+    <string name="constraint_ringer_mode_vibrate">Ringer mode: Vibrate</string>
+    <string name="constraint_ringer_mode_silent">Ringer mode: Silent</string>
+    <string name="constraint_ringer_mode_not_normal">Ringer mode is not: Ring</string>
+    <string name="constraint_ringer_mode_not_vibrate">Ringer mode is not: Vibrate</string>
+    <string name="constraint_ringer_mode_not_silent">Ringer mode is not: Silent</string>
+    <string name="constraint_dnd_mode">Do Not Disturb</string>
+    <string name="constraint_dnd_mode_on">Do Not Disturb is on</string>
+    <string name="constraint_dnd_mode_off">Do Not Disturb is off</string>
+    <string name="constraint_dnd_mode_formatted">Do Not Disturb: %s</string>
+    <string name="constraint_dnd_mode_not_formatted">Do Not Disturb is not: %s</string>
+    <string name="constraint_dnd_mode_any">Any mode</string>
+    <string name="constraint_dnd_mode_bottom_sheet_title">Choose Do Not Disturb mode</string>
+
+    <string name="constraint_charging">Charging</string>
+    <string name="constraint_discharging">Discharging</string>
+    <string name="constraint_hinge_closed">Folded</string>
+    <string name="constraint_hinge_open">Unfolded</string>
+    <string name="constraint_hinge_closed_description">Folded</string>
+    <string name="constraint_hinge_open_description">Unfolded</string>
+    <string name="constraint_hinge_not_closed_description">Device is not folded</string>
+    <string name="constraint_hinge_not_open_description">Device is not unfolded</string>
+
+    <string name="constraint_notification_panel_showing">Notification panel is showing</string>
+    <string name="constraint_notification_panel_not_showing">Notification panel is not showing</string>
+
+    <string name="orientation_0">Portrait (0°)</string>
+    <string name="orientation_90">Landscape (90°)</string>
+    <string name="orientation_180">Portrait (180°)</string>
+    <string name="orientation_270">Landscape (270°)</string>
+
+
+    <!-- Notification posted constraint -->
+    <string name="constraint_notification_posted">Notification is posted</string>
+    <string name="constraint_notification_posted_from_app">Notification from %s</string>
+    <string name="constraint_notification_not_posted_from_app">No notification from %s</string>
+    <string name="constraint_notification_posted_match">Notification %1$s %2$s \"%3$s\"</string>
+    <string name="constraint_notification_not_posted_match">No notification %1$s %2$s \"%3$s\"</string>
+
+    <string name="notification_field_package">app</string>
+    <string name="notification_field_title">title</string>
+    <string name="notification_field_text">text</string>
+
+    <string name="notification_field_package_label">App</string>
+    <string name="notification_field_title_label">Title</string>
+    <string name="notification_field_text_label">Text</string>
+
+    <string name="notification_match_mode_contains_sentence">contains</string>
+    <string name="notification_match_mode_exact_sentence">is exactly</string>
+
+    <string name="notification_match_mode_contains">Contains</string>
+    <string name="notification_match_mode_exact">Exactly</string>
+
+
+    <!-- Notification constraint config screen -->
+    <string name="constraint_edit">Edit constraint</string>
+    <string name="constraint_notification_screen_title">Notification constraint</string>
+    <string name="constraint_notification_field_header">Match on</string>
+    <string name="constraint_notification_match_mode_header">How to match</string>
+    <string name="constraint_notification_value_header">App</string>
+    <string name="constraint_notification_choose_app">Choose app</string>
+    <string name="constraint_notification_value_hint_title">Notification title</string>
+    <string name="constraint_notification_value_hint_text">Notification text</string>
+    <string name="constraint_notification_sensitive_content_note">Some notifications may not match if the device is hiding sensitive notification content, such as on the lock screen.</string>
+    <string name="constraint_time">Time</string>
+    <string name="constraint_time_formatted">Time between %s and %s</string>
+    <string name="constraint_time_not_formatted">Time not between %s and %s</string>
+    <string name="constraint_time_bottom_sheet_title">Time constraint</string>
+    <string name="constraint_time_bottom_sheet_start_time">Start time</string>
+    <string name="constraint_time_bottom_sheet_edit_start_time">Edit start time</string>
+    <string name="constraint_time_bottom_sheet_end_time">End time</string>
+    <string name="constraint_time_bottom_sheet_edit_end_time">Edit end time</string>
+    <!-- Constraints -->
+
+    <!-- Click types -->
+    <string name="clicktype_long_press">Long press</string>
+    <string name="clicktype_double_press">Double press</string>
+    <!-- Click types -->
+
+    <!-- URLs -->
+    <string name="url_play_store_listing" translatable="false">https://play.google.com/store/apps/details?id=io.github.sds100.keymapper</string>
+    <string name="url_kofi" translatable="false">https://ko-fi.com/sethschroeder</string>
+    <string name="url_license" translatable="false">https://github.com/keymapperorg/KeyMapper/blob/master/LICENSE.md</string>
+    <string name="url_changelog" translatable="false">https://github.com/keymapperorg/KeyMapper/blob/develop/CHANGELOG.md</string>
+    <string name="url_translate" translatable="false">https://keymapper.app/contributing/#translating?utm_source=in_app</string>
+    <string name="url_privacy_policy" translatable="false">https://github.com/keymapperorg/KeyMapper/blob/master/PRIVACY_POLICY.md</string>
+    <string name="url_discord_server_invite" translatable="false">https://discord.gg/Suj6nyw</string>
+    <string name="url_trigger_guide" translatable="false">https://keymapper.app/redirects/trigger</string>
+    <string name="url_trigger_options_guide" translatable="false">https://keymapper.app/redirects/trigger-options</string>
+    <string name="url_action_guide" translatable="false">https://keymapper.app/redirects/action</string>
+    <string name="url_constraints_guide" translatable="false">https://keymapper.app/redirects/constraints</string>
+    <string name="url_fingerprint_map_options_guide" translatable="false">https://keymapper.app/redirects/fingerprint-map-options</string>
+    <string name="url_quick_start_guide" translatable="false">https://keymapper.app/redirects/quick-start</string>
+    <string name="url_faq" translatable="false">https://keymapper.app/redirects/faq</string>
+    <string name="url_dont_kill_my_app" translatable="false">https://dontkillmyapp.com</string>
+    <string name="url_keymap_action_options_guide" translatable="false">https://keymapper.app/redirects/keymap-action-options</string>
+    <string name="url_trigger_key_options_guide" translatable="false">https://keymapper.app/redirects/trigger-key-options</string>
+    <string name="url_android_11_bug_reset_id_work_around_setting_guide" translatable="false">https://keymapper.app/redirects/android-11-device-id-bug-work-around</string>
+    <string name="url_cant_find_accessibility_settings_issue" translatable="false">https://keymapper.app/redirects/cant-find-accessibility-settings</string>
+    <string name="url_restricted_setting" translatable="false">https://keymapper.app/redirects/restricted-settings</string>
+    <string name="url_shizuku_setting_benefits" translatable="false">https://keymapper.app/redirects/shizuku-benefits</string>
+    <string name="url_settings_guide" translatable="false">https://keymapper.app/redirects/settings</string>
+    <string name="url_intent_set_flags_help" translatable="false">https://developer.android.com/reference/android/content/Intent#setFlags(int)</string>
+    <string name="url_github_repo" translatable="false">https://github.com/keymapperorg/KeyMapper</string>
+    <string name="url_rate" translatable="false">https://play.google.com/store/apps/details?id=io.github.sds100.keymapper</string>
+    <string name="url_website" translatable="false">https://keymapper.app?utm_source=in_app</string>
+    <string name="url_advanced_triggers" translatable="false">https://keymapper.app/redirects/advanced-triggers</string>
+    <string name="url_assistant_trigger_instructions" translatable="false">https://keymapper.app/redirects/assistant-trigger</string>
+    <string name="url_floating_buttons_guide" translatable="false">https://keymapper.app/redirects/floating-buttons</string>
+    <string name="url_floating_layouts_guide" translatable="false">https://keymapper.app/redirects/floating-layouts</string>
+    <string name="url_floating_button_config_guide" translatable="false">https://keymapper.app/redirects/floating-button-config</string>
+
+    <string name="url_github_create_issue_bug" translatable="false">https://github.com/keymapperorg/KeyMapper/issues/new/choose</string>
+    <string name="url_youtube_video" translatable="false">https://youtube.com/shorts/v7l2JYP14L0?feature=share</string>
+    <!-- URLs -->
+
+    <!-- Activity titles -->
+    <!-- Activity titles -->
+
+    <!--  Bug report slides-->
+
+    <string name="slide_title_read_dont_kill_my_app">Turn off app killing</string>
+    <string name="slide_description_read_dont_kill_my_app">Follow the amazing guide at dontkillmyapp.com that shows you how to turn off all the app killing "features" on your phone.
+
+    \n\nOnce you have read the guide you will need to go to the next slide and restart the accessibility service.</string>
+    <string name="slide_button_read_dont_kill_my_app">Open guide</string>
+
+    <string name="slide_title_restart_accessibility_service">Restart the accessibility service</string>
+    <string name="slide_description_restart_accessibility_service">The accessibility service must be restarted. Turn it off and on.</string>
+
+    <string name="slide_title_create_bug_report">Report a bug</string>
+    <string name="slide_description_create_bug_report">Choose a location to save the bug report to by tapping "create report". The next slide will tell how you can you can send it to the developer.</string>
+    <string name="slide_button_create_bug_report">Create report</string>
+
+    <string name="slide_title_share_bug_report">Share the report</string>
+    <string name="slide_description_share_bug_report">There are 2 ways to share the bug report to the developer. Either join the Discord server or create a GitHub issue. Make sure that you attach the bug report to your message!</string>
+    <string name="slide_button_share_discord">Discord</string>
+    <string name="slide_button_share_github">GitHub</string>
+
+    <!--  Bug report slides-->
+
+    <!-- Menu action titles-->
+    <string name="action_settings">Settings</string>
+    <string name="action_about">About</string>
+    <string name="action_search">Search</string>
+    <string name="action_help">Help</string>
+    <string name="action_report_bug">Report bug</string>
+    <string name="action_change_keyboard">Show input method picker</string>
+    <string name="action_save">Save</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_backup_everything">Back up everything</string>
+    <string name="action_tap_to_pause_keymaps">Tap to pause</string>
+    <string name="action_tap_to_resume_keymaps">Tap to resume</string>
+    <string name="action_share_log">Share</string>
+    <string name="action_short_log_message">Toggle short messages</string>
+    <string name="action_copy_log">Copy</string>
+    <string name="action_clear_log">Clear</string>
+    <!-- Menu action titles-->
+
+    <!-- Button titles -->
+    <string name="button_add_action">Add action</string>
+    <string name="button_record_trigger">Tap to record trigger</string>
+    <string name="button_record_trigger_expert_mode">Record with Expert Mode</string>
+    <string name="button_enable_expert_mode">Enable Expert Mode</string>
+    <string name="button_advanced_triggers_badge">NEW!</string>
+    <string name="button_done">Done</string>
+    <string name="button_fix">Fix</string>
+    <string name="button_recording_trigger_countdown">Press your keys</string>
+    <string name="button_add_constraint">Add constraint</string>
+    <string name="button_choose_keycode">Choose Key code</string>
+    <string name="button_add_intent_extra">Add extra</string>
+    <string name="button_help">Help</string>
+    <string name="button_pick_coordinate_select_screenshot">Select screenshot (optional)</string>
+    <string name="button_config_intent_choose_activity">Choose activity</string>
+    <string name="button_config_intent_set_flags">Set flags</string>
+    <string name="button_slider_repeat_no_limit">No limit</string>
+    <string name="button_choose_sound_file">Choose sound file</string>
+    <string name="button_choose_system_sound_file">Choose system ringtone</string>
+    <string name="button_edit_action">Edit action</string>
+    <string name="button_replace_action">Replace action</string>
+    <!-- Button titles -->
+
+    <!-- Dialog stuff -->
+    <string name="dialog_title_root_prompt">Root permission needed!</string>
+    <string name="dialog_title_cant_find_accessibility_settings_page">Can\'t find the accessibility settings page</string>
+    <string name="dialog_title_unsaved_changes">Unsaved changes</string>
+    <string name="dialog_message_unsaved_changes"> You have unsaved changes. If you discard them, your edits will be lost.</string>
+    <string name="dialog_message_root_prompt">Please grant Key Mapper root permission in your root management app, such as Magisk.</string>
+
+    <string name="dialog_title_write_secure_settings">Grant WRITE_SECURE_SETTINGS permission</string>
+    <string name="dialog_message_write_secure_settings">You will need to use Expert Mode to grant this permission.</string>
+
+    <string name="dialog_message_cant_find_accessibility_settings_page">Your device doesn\'t seem to have an accessibility services settings page. You can set up Expert Mode or run the ADB command \"adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS\".</string>
+    <string name="dialog_message_parallel_trigger_order">You must hold down the keys in the order that they are listed.</string>
+    <string name="dialog_message_sequence_trigger_explanation">There is a timeout to input this trigger. You can change this timeout in the "Options" tab.</string>
+    <string name="tip_parallel_trigger_title">How to use this trigger</string>
+    <string name="tip_sequence_trigger_title">Sequence triggers</string>
+    <string name="tip_screen_off_trigger_title">Trigger when screen is off</string>
+    <string name="tip_screen_off_trigger_message">This key map cannot be detected when the screen is off because the trigger was not recorded with Expert Mode. Re-record the trigger with Expert Mode to enable screen-off remapping.</string>
+    <string name="dialog_message_bt_constraint_limitation">Android doesn\'t allow apps to get a list of connected (not paired) Bluetooth devices. Apps can only detect when they are connected and disconnected. So if your Bluetooth device is already connected to your device when the accessibility service starts, you will have to reconnect it for the app to know it is connected.</string>
+    <string name="dialog_title_change_location_or_disable">Automatic backup</string>
+    <string name="dialog_message_change_location_or_disable">Change location or turn off automatic back up?</string>
+    <string name="dialog_message_password_screen_lock_warning">If you use a PIN or Pattern to unlock your device, then you don\'t have to worry. But if you have a Password screen lock, you will *NOT* be able to unlock your phone if you use the Key Mapper Input Method because it doesn\'t have a GUI. You can grant Key Mapper WRITE_SECURE_SETTINGS permission so it can show a notification to switch to and from the keyboard. There is a guide on how to do this if you tap the question mark at the bottom of the screen.</string>
+    <string name="dialog_message_select_compatible_ime">Select the input method for actions that require one. You can change this later by tapping \"Select keyboard for actions\" in the bottom menu of the home screen.</string>
+    <string name="dialog_message_settings_no_external_devices_connected">No external devices connected.</string>
+
+    <string name="dialog_title_disable_battery_optimisation">Disable battery optimization</string>
+    <string name="dialog_message_disable_battery_optimisation">You <b>MUST</b> read this <b>all</b> otherwise you will get <b>frustrated</b> in the future!\n\nTapping \"fix partially\" <b>might</b> prevent Android from stopping the app while it is in the background.\n\n<b>This is NOT ENOUGH</b>. Your OEM\'s skin such as MIUI or Samsung Experience may have other app killing features so you MUST turn them off for Key Mapper as well by following the online guide at dontkillmyapp.com.</string>
+
+    <string name="dialog_title_manage_external_storage">Grant full file access</string>
+    <string name="dialog_message_manage_external_storage">Key Mapper needs "All files access" to show backup files copied here from another device, since Android TV has no built-in file picker. This permission is only requested in the F-Droid build because Google Play restricts it to file-manager apps.</string>
+
+    <string name="dialog_message_restart_accessibility_service">Restart the accessibility service by turning it <i>off</i> and <i>on</i>.</string>
+
+
+    <string name="dialog_title_key_mapper_crashed">Accessibility service needs restarting</string>
+    <string name="dialog_message_key_mapper_crashed">Key Mapper\'s accessibility service was stopped by the system.\n\nTo fix this, restart it by turning the accessibility service off and then on again.</string>
+    <string name="dialog_button_read_dont_kill_my_app_yes">Proceed</string>
+    <string name="dialog_button_read_dont_kill_my_app_no">Ignore</string>
+
+    <string name="dialog_title_failed_to_create_bug_report">Failed to create bug report</string>
+
+    <string name="dialog_title_home_fix_error">Fix errors</string>
+
+    <string name="dialog_message_no_app_found_to_create_file">You have no files app installed that allows you to create a file for Key Mapper. Please install a file manager.</string>
+    <string name="dialog_message_no_app_found_to_choose_a_file">You have no files app installed that allows you to choose a file for Key Mapper. Please install a file manager.</string>
+
+    <string name="dialog_title_accessibility_service_explanation">Accessibility service must be enabled</string>
+    <string name="dialog_message_accessibility_service_explanation">@string/accessibility_service_explanation</string>
+
+    <string name="dialog_restricted_setting_message">You may need to allow Restricted Settings.</string>
+    <string name="dialog_restricted_setting_link_text">Tap to read instructions.</string>
+
+    <string name="dialog_title_fix_dnd_trigger_error">Grant Do Not Disturb access</string>
+    <string name="dialog_message_fix_dnd_trigger_error">You will be taken to your device\'s settings page to manage which apps can modify the Do Not Disturb state. This is <b>not present on some devices</b> so tap don\'t show again if you do not see Key Mapper in the list.</string>
+
+    <string name="dialog_message_sort_sort_by">Sort by</string>
+    <string name="sorting_drag_and_drop_list_help">Drag the handles to adjust priorities. The item at the top is the most important. You must tap the item to enable sorting and toggle ascending/descending.</string>
+    <string name="sorting_drag_and_drop_list_help_example">Example: To sort by Actions (ascending) first and Triggers (descending) second: tap and drag Actions to the first position and set it to ascending, then tap and drag Triggers to the second position and set it to descending.</string>
+    <string name="drag_handle_for">Drag handle for %1$s</string>
+    <string name="accessibility_action_move_up">Move up</string>
+    <string name="accessibility_action_move_down">Move down</string>
+    <string name="show_example">Show example</string>
+
+    <string name="dialog_title_request_notification_permission">Turn on notifications</string>
+    <string name="dialog_message_request_notification_permission">Some actions and options need this permission to work. You can also get notified when there is important news about the app.</string>
+
+    <string name="dialog_title_migrate_screen_off_key_map">Migrate this screen off trigger</string>
+    <string name="dialog_message_migrate_screen_off_key_map">We\'re sorry for the disruption. We\'ve introduced a *free* feature called Expert Mode that replaces the old screen off remapping option. This feature is much more reliable and unlocks remapping the power button too.\n\nDue to the way it works you will need to record this trigger again with Expert Mode.</string>
+    <string name="dialog_button_migrate_screen_off_key_map">Proceed</string>
+
+    <string name="dialog_title_grant_read_logs_permission_title">Grant READ_LOGS permission</string>
+    <string name="dialog_title_grant_read_logs_permission_message">You will need to be rooted or have enabled Expert Mode for this to work. The system will then close the app when it grants this permission. You will need to open it again yourself and try sharing the logcat again.</string>
+
+
+    <string name="pos_done">Done</string>
+    <string name="pos_kill">Kill</string>
+    <string name="pos_start_service_with_expert_mode">Use Expert Mode</string>
+    <string name="pos_change_location">Change</string>
+    <string name="pos_turn_off_stock_battery_optimisation">Fix partially</string>
+    <string name="pos_ok">OK</string>
+    <string name="pos_restart">Restart</string>
+    <string name="pos_never_show_again">Never show again</string>
+    <string name="pos_apply">Apply</string>
+    <string name="pos_discard_changes">Discard changes</string>
+    <string name="pos_save">Save</string>
+    <string name="pos_understood">Understood</string>
+    <string name="pos_turn_on">Turn on</string>
+    <string name="pos_proceed">Proceed</string>
+    <string name="pos_grant_access">Grant access</string>
+
+    <string name="neg_turn_off">Turn off</string>
+    <string name="neg_cancel">Cancel</string>
+    <string name="neg_dont_show_again">Don\'t show again</string>
+    <string name="neg_keep_editing">Keep editing</string>
+    <string name="neg_no_thanks">No thanks</string>
+
+    <string name="neutral_hide">Hide</string>
+    <string name="neutral_go_to_dont_kill_my_app">Online guide</string>
+    <string name="neutral_go_to_settings">Settings</string>
+    <string name="neutral_intent_docs">Docs</string>
+    <string name="neutral_changelog">Changelog</string>
+
+    <string name="dialog_button_fix">Fix</string>
+
+    <!-- Dialog stuff -->
+
+    <!-- Notification strings -->
+    <string name="notification_channel_toggle_mappings">Pause/Resume key maps</string>
+    <string name="notification_channel_keyboard_hidden">Keyboard is hidden warning</string>
+    <string name="notification_channel_toggle_keyboard">Toggle Key Mapper Input Method</string>
+    <string name="notification_channel_new_features">New features</string>
+    <string name="notification_channel_custom_notifications">Custom notifications</string>
+
+    <string name="notification_keymaps_resumed_title">Running</string>
+    <string name="notification_keymaps_resumed_text">Tap to open Key Mapper.</string>
+    <string name="notification_action_pause">Pause</string>
+
+    <string name="notification_keymaps_paused_title">Paused</string>
+    <string name="notification_keymaps_paused_text">Tap to open Key Mapper.</string>
+    <string name="notification_action_resume">Resume</string>
+
+    <string name="notification_action_dismiss">Dismiss</string>
+
+    <string name="notification_action_restart_accessibility_service">Restart</string>
+
+    <string name="notification_accessibility_service_disabled_title">Accessibility service disabled</string>
+    <string name="notification_accessibility_service_disabled_text">Tap to start the accessibility service.</string>
+
+    <string name="notification_accessibility_service_crashed_title">Accessibility service needs restarting!</string>
+    <string name="notification_accessibility_service_crashed_text">The accessibility service has crashed! Your phone might be aggressively killing it! Tap to restart the accessibility service.</string>
+
+    <!--  remove accessibility from the word because the other notification buttons arent visible on small screens  -->
+    <string name="notification_action_stop_acc_service">Stop service</string>
+
+    <string name="notification_keyboard_hidden_title">Keyboard is hidden!</string>
+    <string name="notification_keyboard_hidden_text">Tap \'show keyboard\' to start showing the keyboard again.</string>
+
+    <string name="notification_toggle_keyboard_title">Toggle Key Mapper Input Method</string>
+    <string name="notification_toggle_keyboard_text">Tap \'toggle\' to switch to and from the Key Mapper Input Method.</string>
+    <string name="notification_toggle_keyboard_action">Toggle</string>
+
+    <string name="notification_migrate_screen_off_key_map_title">Your screen off key maps need attention!</string>
+    <string name="notification_migrate_screen_off_key_map_text">We\'re sorry for the disruption but you will need to record your screen off key maps again.</string>
+    <!-- Notification strings -->
+
+    <!--Preference titles and summaries-->
+    <string name="title_pref_long_press_delay">Default long press delay</string>
+    <string name="summary_pref_long_press_delay">How long a button should be pressed for it to be detected as a long press. Default is 500ms. Can be overridden in a key map\'s options.</string>
+
+    <string name="title_pref_double_press_delay">Default double press duration</string>
+    <string name="summary_pref_double_press_delay">How fast does a button have to be double pressed for it to be detected as a double press. Default is 300ms. Can be overridden in a key map\'s options.</string>
+
+    <string name="summary_pref_vibration_duration">How long to vibrate if vibrating is enabled for a key map. Default is 200ms. Can be overridden in a key map\'s options.</string>
+    <string name="title_pref_vibration_duration">Default vibrate duration</string>
+
+    <string name="summary_pref_repeat_delay">How long the trigger needs to be held down for the action to start repeating. Default is 400ms. Can be overridden in a key map\'s options.</string>
+    <string name="title_pref_repeat_delay">Default delay until repeat</string>
+
+    <string name="summary_pref_repeat_rate">The delay between every time an action is repeated. Default is 50ms. Can be overridden in a key map\'s options.</string>
+    <string name="title_pref_repeat_rate">Default delay between repeats</string>
+
+    <string name="summary_pref_sequence_trigger_timeout">The time allowed to complete a sequence trigger. Default is 1000ms. Can be overridden in a key map\'s options.</string>
+    <string name="title_pref_sequence_trigger_timeout">Default sequence trigger timeout</string>
+
+    <string name="title_pref_reset_defaults">Reset</string>
+
+    <string name="title_pref_force_vibrate">Make all key maps vibrate</string>
+    <string name="summary_pref_force_vibrate">Every time a key map is triggered</string>
+
+    <string name="title_pref_show_toggle_keymaps_notification">Show pause/resume notification</string>
+    <string name="summary_pref_show_toggle_keymaps_notification">Toggle your key maps on and off</string>
+
+    <string name="title_pref_automatic_backup_location_enabled">Change automatic backup location</string>
+    <string name="title_pref_automatic_backup_location_disabled">Turn on automatic backup</string>
+    <string name="summary_pref_automatic_backup_location_disabled">Back up after modifying key maps</string>
+
+    <string name="title_pref_auto_change_ime_on_connection">Automatically change the on-screen keyboard when a device (e.g a keyboard) connects/disconnects</string>
+    <string name="summary_pref_auto_change_ime_on_connection">The Key Mapper Input Method will be automatically selected when a chosen device is connected. Your normal keyboard will be automatically selected when the device disconnects.</string>
+
+    <string name="title_pref_auto_change_ime_on_input_focus">Automatically change the on-screen keyboard when you start inputting text</string>
+    <string name="summary_pref_auto_change_ime_on_input_focus">The last used normal on-screen keyboard will be automatically selected when you try to open the keyboard. The Key Mapper Input Method will be automatically selected once you stop using the keyboard.</string>
+
+    <string name="title_pref_show_toast_when_auto_changing_ime">On-screen message</string>
+    <string name="summary_pref_show_toast_when_auto_changing_ime">Show when automatically changing the keyboard</string>
+
+    <string name="title_pref_root_permission">Request root permission</string>
+    <string name="summary_pref_root_permission">If your device is rooted then this will show the root permission pop up from Magisk or your root app.</string>
+
+    <string name="title_pref_dark_theme">Choose theme</string>
+    <string name="summary_pref_dark_theme">Light and dark themes available</string>
+
+    <string name="summary_pref_show_toggle_keyboard_notification">Switch between the Key Mapper Input Method and your normal keyboard when you tap the notification.</string>
+    <string name="title_pref_show_toggle_keyboard_notification">Toggle Key Mapper Input Method notification</string>
+
+    <string name="title_pref_toggle_keyboard_on_toggle_keymaps">Automatically change the keyboard when toggling key maps</string>
+    <string name="summary_pref_toggle_keyboard_on_toggle_keymaps">Automatically select the Key Mapper Input Method when you resume your key maps and select your default keyboard when pausing them.</string>
+
+    <string name="title_pref_hide_home_screen_alerts">Hide home screen alerts</string>
+    <string name="summary_pref_hide_home_screen_alerts">Hide the alerts at the top of the home screen</string>
+
+    <string name="title_pref_show_device_descriptors">Show device IDs</string>
+    <string name="summary_pref_show_device_descriptors">Differentiate devices with the same name</string>
+
+    <string name="title_pref_toggle_logging">Enable extra logging</string>
+    <string name="summary_pref_toggle_logging">Record more detailed logs</string>
+    <string name="title_pref_view_and_share_log">View Key Mapper log</string>
+    <string name="summary_pref_view_and_share_log">Share this with the developer if you\'re having issues</string>
+
+    <string name="title_pref_share_logcat">Share logcat</string>
+    <string name="summary_pref_share_logcat">Share the entire system log</string>
+    <string name="dialog_title_share_logcat_error">Sharing logcat failed</string>
+
+    <string name="title_pref_get_event_debug">Expert Mode debug</string>
+    <string name="summary_pref_get_event_debug">View raw input device info and events</string>
+    <string name="title_debug_getevent">Expert Mode Debug</string>
+    <string name="debug_getevent_expert_mode_required">Expert Mode is required to use getevent. Start Expert Mode and then return to this screen.</string>
+    <string name="debug_getevent_start_recording">Record</string>
+    <string name="debug_getevent_stop_recording">Stop Recording</string>
+    <string name="debug_getevent_clear">Clear output</string>
+    <string name="debug_getevent_refresh">Refresh</string>
+    <string name="debug_getevent_loading">Loading device info\u2026</string>
+    <string name="debug_getevent_copy">Copy to clipboard</string>
+    <string name="debug_getevent_save">Save to file</string>
+    <string name="debug_getevent_tab_info">Info</string>
+    <string name="debug_getevent_tab_events">Events</string>
+    <string name="debug_getevent_events_output_after_recording">Output appears after recording stops.</string>
+    <string name="debug_getevent_events_empty">Record events by tapping the record button below. All key maps will be temporarily paused.</string>
+
+    <string name="title_pref_report_issue">Report issue</string>
+
+    <string name="title_pref_delete_sound_files">Delete sound files</string>
+    <string name="summary_pref_delete_sound_files">Delete sound files that can be used for the Sound action.</string>
+
+    <string name="title_pref_grant_write_secure_settings_not_granted">Grant permission</string>
+    <string name="title_pref_grant_write_secure_settings_granted">Permission granted</string>
+
+    <string name="title_pref_grant_shizuku_install_app_not_installed">1. Shizuku is not installed! Tap to download the Shizuku app.</string>
+    <string name="title_pref_grant_shizuku_install_app_installed">1. Shizuku is installed.</string>
+
+    <string name="title_pref_grant_shizuku_not_started">2. Shizuku is not started! Tap to open the Shizuku app and then read their instructions that explain how to start it.</string>
+    <string name="title_pref_grant_shizuku_started">2. Shizuku is started.</string>
+
+    <string name="title_pref_grant_shizuku_not_granted">3. Key Mapper does not have permission to use Shizuku. Tap to grant this permission.</string>
+    <string name="title_pref_grant_shizuku_granted">3. Key Mapper will automatically use Shizuku. Tap to read which Key Mapper features use Shizuku.</string>
+
+    <string name="title_pref_default_options">Change default options</string>
+    <string name="summary_pref_default_options">For triggers and actions</string>
+
+    <string name="title_pref_default_do_not_remap">Passthrough key events</string>
+    <string name="summary_pref_default_do_not_remap">Keep original function of remapped keys</string>
+
+    <string name="title_pref_reset_settings">Reset all</string>
+    <string name="dialog_title_reset_settings">DANGER!</string>
+    <string name="dialog_message_reset_settings">Are you sure you want to reset all settings in the app to the default? Your existing key maps will not be affected. The introductions and warning pop ups will show again.</string>
+    <string name="pos_button_reset_settings">Yes, reset</string>
+
+    <string name="settings_reset_app_bar_button">Reset all</string>
+    <string name="settings_section_customize_experience_title">Customize your experience</string>
+    <string name="settings_section_key_maps_title">Key maps</string>
+    <string name="settings_section_data_management_title">Data management</string>
+    <string name="settings_section_onscreen_keyboard_title">On-screen keyboard options</string>
+    <string name="settings_section_power_user_title">Power user options</string>
+    <string name="settings_section_debugging_title">Debugging</string>
+    <string name="settings_section_notifications">Notifications</string>
+
+    <!--Preference titles and summaries-->
+
+    <!--Preference categories-->
+    <string name="title_pref_category_root">Root settings</string>
+    <string name="summary_pref_category_root">These options will only work on root devices! If you don\'t know what root is or whether your device is rooted, please don\'t leave a poor review if they don\'t work. :)</string>
+
+    <string name="title_pref_category_write_secure_settings">Require WRITE_SECURE_SETTINGS permission</string>
+    <string name="summary_pref_category_write_secure_settings">These options are only enabled if Key Mapper has WRITE_SECURE_SETTINGS permission. Click the button below to learn how to grant the permission.</string>
+
+    <string name="title_pref_automatically_change_ime">Automatically switch keyboard</string>
+    <string name="summary_pref_automatically_change_ime">Switch when needed then switch back</string>
+
+    <string name="title_pref_automatically_change_ime_choose_devices">Choose devices</string>
+    <string name="summary_pref_automatically_change_ime_choose_devices">Choose which devices trigger automatic keyboard switching</string>
+
+    <string name="title_pref_category_log">Logging</string>
+    <string name="summary_pref_category_log">This may add latency to your key maps so only turn this on if you are trying to debug the app or have been asked to by the developer.</string>
+
+    <string name="title_pref_expert_mode">Use Expert Mode</string>
+    <string name="summary_pref_expert_mode">Advanced detection of key events and more</string>
+
+    <string name="title_pref_pause_resume_by_intent">Pause/resume by intent</string>
+    <string name="summary_pref_pause_resume_by_intent">Pause, resume, or toggle all key maps from another app</string>
+
+    <string name="title_pref_enable_disable_groups_by_intent">Enable/disable groups by intent</string>
+    <string name="summary_pref_enable_disable_groups_by_intent">Enable, disable, or toggle a group from another app</string>
+
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+    <!--Preference categories-->
+
+    <!--flags-->
+    <string name="flag_show_volume_dialog">Show volume dialog</string>
+    <string name="flag_vibrate">Vibrate</string>
+    <string name="flag_show_toast">Show an on-screen message</string>
+    <string name="flag_long_press_double_vibration">Vibrate again on long press</string>
+
+    <string name="flag_repeat_build_description_start">Repeat</string>
+    <string name="flag_repeat_build_description_limit">%dx</string>
+    <string name="flag_repeat_build_description_repeat_delay">after %dms</string>
+    <string name="flag_repeat_build_description_repeat_rate">every %dms</string>
+    <string name="flag_repeat_build_description_until_pressed_again">until pressed again</string>
+    <string name="flag_repeat_build_description_until_released">until released</string>
+
+    <string name="flag_repeat_actions">Repeat</string>
+
+    <string name="flag_hold_down">Hold down</string>
+    <string name="flag_hold_down_until_pressed_again">Hold down until pressed again</string>
+    <string name="flag_dont_override_default_action">Passthrough</string>
+    <string name="flag_trigger_from_other_apps_copy_uid">Copy key map id</string>
+    <string name="flag_detect_from_input_method">⌨</string>
+    <!--flags-->
+
+    <!-- system action options -->
+    <string name="stream_accessibility">Accessibility</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="stream_dtmf">DTMF</string>
+    <string name="stream_music">Music</string>
+    <string name="stream_notification">Notifications</string>
+    <string name="stream_ring">Ring</string>
+    <string name="stream_system">System</string>
+    <string name="stream_voice_call">Voice call</string>
+
+    <string name="ringer_mode_normal">Normal</string>
+    <string name="ringer_mode_vibrate">Vibrate</string>
+    <string name="ringer_mode_silent">Silent</string>
+
+    <string name="lens_front">Front</string>
+    <string name="lens_back">Back</string>
+
+    <string name="dnd_mode_alarms">Alarms</string>
+    <string name="dnd_mode_priority">Priority</string>
+    <string name="dnd_mode_none">Nothing</string>
+    <!-- system action options -->
+
+    <!-- Tiles -->
+    <string name="tile_pause_title">Pause key maps</string>
+    <string name="tile_resume_title">Resume key maps</string>
+    <string name="tile_paused_subtitle">Paused</string>
+    <string name="tile_running_subtitle">Running</string>
+    <string name="tile_service_disabled">Service Disabled</string>
+    <string name="tile_accessibility_service_disabled_content_description">Key Mapper accessibility service is disabled</string>
+    <string name="tile_toggle_keymapper_keyboard">Toggle Key Mapper Input Method</string>
+    <!-- Tiles -->
+
+    <!-- Meta States -->
+    <string name="meta_state_ctrl">Ctrl</string>
+    <string name="meta_state_ctrl_left">Ctrl left</string>
+    <string name="meta_state_ctrl_right">Ctrl right</string>
+
+    <string name="meta_state_alt">Alt</string>
+    <string name="meta_state_alt_left">Alt left</string>
+    <string name="meta_state_alt_right">Alt right</string>
+
+    <string name="meta_state_shift">Shift</string>
+    <string name="meta_state_shift_left">Shift left</string>
+    <string name="meta_state_shift_right">Shift right</string>
+
+    <string name="meta_state_meta">Meta</string>
+    <string name="meta_state_meta_left">Meta left</string>
+    <string name="meta_state_meta_right">Meta right</string>
+
+    <string name="meta_state_sym">Sym</string>
+    <string name="meta_state_function">Func</string>
+    <string name="meta_state_caps_lock">Caps Lock</string>
+    <string name="meta_state_num_lock">Num Lock</string>
+    <string name="meta_state_scroll_lock">Scroll Lock</string>
+    <!-- Meta States -->
+
+    <!-- Error messages -->
+    <string name="error_ime_must_be_chosen">You must be using the Key Mapper Input Method for this action to work!</string>
+
+    <string name="error_app_isnt_installed">The app with package name %s isn\'t installed!</string>
+    <string name="error_app_isnt_installed_named">%s isn\'t installed!</string>
+
+    <string name="error_app_is_disabled_package_name">App %s is disabled!</string>
+    <string name="error_action_requires_write_settings_permission">You need to grant Key Mapper permission to modify system settings.</string>
+    <string name="error_action_requires_manage_external_storage_permission">Key Mapper needs "All files access" permission for this.</string>
+    <string name="error_requires_root">This requires root permission!</string>
+    <string name="error_action_requires_camera_permission">This action requires camera permission!</string>
+    <string name="error_sdk_version_too_low">Requires Android %s or newer</string>
+    <string name="error_sdk_version_too_high">Requires Android %s or older</string>
+    <string name="error_system_feature_camera_unsupported">Your device doesn\'t have a camera.</string>
+    <string name="error_system_feature_nfc_unsupported">Your device doesn\'t support NFC.</string>
+    <string name="error_system_feature_fingerprint_unsupported">Your device doesn\'t have a fingerprint reader.</string>
+    <string name="error_system_feature_wifi_unsupported">Your device doesn\'t support WiFi.</string>
+    <string name="error_system_feature_bluetooth_unsupported">Your device doesn\'t support Bluetooth.</string>
+    <string name="error_system_feature_device_admin_unsupported">Your device doesn\'t support device policy enforcement.</string>
+    <string name="error_system_feature_camera_flash_unsupported">Your device doesn\'t have a camera flash.</string>
+    <string name="error_system_feature_telephony_unsupported">Your device can not use telephony features. Is a SIM card inserted?</string>
+    <string name="error_system_feature_hinge_unsupported">Your device doesn\'t have a hinge.</string>
+    <string name="error_cant_find_ime_settings">Can\'t find the keyboard settings page!</string>
+    <string name="error_need_to_enable_device_admin">Key Mapper needs to be a device administrator!</string>
+    <string name="error_keymapper_doesnt_have_permission_app_shortcut">Key Mapper doesn\'t have permission to use that shortcut</string>
+    <string name="error_action_notification_policy_permission">The app needs permission to change the Do Not Disturb state!</string>
+    <string name="error_action_requires_read_phone_state_permission">Permission needed to read the phone state!</string>
+    <string name="error_cant_find_write_settings_page">Can\'t find the WRITE_SETTINGS permission page!</string>
+    <string name="error_opening_app_shortcut">Error opening this app shortcut</string>
+    <string name="error_cant_find_dnd_access_settings">Can\'t find the Do Not Disturb access permission settings!</string>
+    <string name="error_need_write_secure_settings_permission">Key Mapper needs WRITE_SECURE_SETTINGS permission.</string>
+    <string name="error_no_app_to_phone_call">There is no app that can start this phone call</string>
+    <string name="error_no_app_to_send_sms">There is no app that can send this SMS</string>
+
+    <string name="error_camera_in_use">Camera is in use!</string>
+    <string name="error_camera_disconnected">Camera disconnected!</string>
+    <string name="error_camera_disabled">Camera disabled!</string>
+    <string name="error_camera_error">Camera error!</string>
+    <string name="error_max_cameras_in_use">Maximum number of cameras in use!</string>
+    <string name="error_front_flash_not_found">No front flash</string>
+    <string name="error_back_flash_not_found">No back flash</string>
+    <string name="error_variable_flashlight_strength_unsupported">Variable flashlight strength unsupported</string>
+    <string name="error_night_display_not_supported">Your device doesn\'t support night display.</string>
+
+    <string name="error_accessibility_service_disabled">Accessibility service needs to be enabled!</string>
+    <string name="error_accessibility_service_crashed">The accessibility service needs to be restarted!</string>
+    <string name="error_launcher_shortcuts_not_supported">Your launcher doesn\'t support shortcuts.</string>
+
+    <string name="error_key_mapper_ime_service_disabled">The Key Mapper Input Method needs to be enabled!</string>
+    <string name="error_ime_not_found">Can\'t find the %s input method</string>
+    <string name="error_cant_show_ime_picker_in_background">The input method picker can\'t be shown!</string>
+    <string name="error_failed_to_find_accessibility_node">Failed to find accessibility node!</string>
+    <string name="error_failed_to_perform_accessibility_global_action">Failed perform global action %s!</string>
+    <string name="error_fix_key_event_action">This action needs setting up</string>
+
+    <string name="error_battery_optimisation_activity_not_found">Battery optimization settings not found! If it exists, open it manually.</string>
+    <string name="toast_find_keymapper_in_battery_optimisation_list">Find Key Mapper in the list and disable battery optimization for it</string>
+    <string name="toast_tv_find_special_app_access">Go to Special app access -> Energy Optimization -> Disable Key Mapper</string>
+    <string name="toast_tv_can_not_find_special_app_access">Go to Settings -> Special app access -> Energy Optimization -> Disable Key Mapper</string>
+    <string name="error_manage_external_storage_activity_not_found">Couldn\'t find the "All files access" settings page on this device.</string>
+
+    <string name="error_extra_not_found">Extra (%s) not found!</string>
+    <string name="error_duplicate_constraint">You can\'t have duplicate constraints!</string>
+    <string name="error_cant_be_empty">Can\'t be empty!</string>
+    <string name="error_device_not_found">Device not found!</string>
+    <string name="error_empty_json">Empty JSON file!</string>
+    <string name="error_file_access_denied">File access denied! %s</string>
+    <string name="error_io_error">Unknown IO error!</string>
+    <string name="error_starter_files_unavailable">Storage is unavailable. Please try again in a moment.</string>
+    <string name="error_file_operation_cancelled">Canceled!</string>
+    <string name="error_invalid_number">Invalid number!</string>
+    <string name="error_number_too_small">Must be at least %s!</string>
+    <string name="error_number_too_big">Must be at most %s!</string>
+    <string name="error_number_overflow">The variable is too big or too small to store!</string>
+    <string name="error_battery_optimisation_enabled">Battery optimization is turned on! Turn this off because this can randomly stop Key Mapper from working.</string>
+    <string name="error_denied_notification_listener_service_permission">Denied notification access permission!</string>
+    <string name="error_invalid_intent_extra_value">Invalid!</string>
+    <string name="error_denied_call_phone_permission">Denied permission to start phone calls!</string>
+    <string name="error_denied_send_sms_permission">Denied permission to send SMS messages!</string>
+    <string name="error_sms_generic_failure">Failed to send SMS. Is the number correct?</string>
+    <string name="error_sms_radio_off">Can\'t send SMS. Turn off airplane mode.</string>
+    <string name="error_sms_no_service">Can\'t send SMS. No cellular service.</string>
+    <string name="error_sms_limit_exceeded">SMS sending limit exceeded. Try again later.</string>
+    <string name="error_sms_network_reject">Network rejected the SMS.</string>
+    <string name="error_sms_no_memory">Can\'t send SMS. Device is out of memory.</string>
+    <string name="error_sms_invalid_format">Invalid SMS message format.</string>
+    <string name="error_sms_network_error">Can\'t send SMS. Network error.</string>
+    <string name="error_sms_blocked_during_emergency">Can\'t send SMS during emergency call.</string>
+    <string name="error_sms_no_sim">Can\'t send SMS. No SIM card detected.</string>
+    <string name="error_backup_version_too_new">You will need to update Key Mapper to the latest version to use this backup.</string>
+    <string name="error_voice_assistant_not_found">There is no voice assistant installed!</string>
+    <string name="error_insufficient_permissions">Insufficient permissions</string>
+    <string name="error_no_incompatible_input_methods_installed">You have no on-screen keyboards installed!</string>
+    <string name="error_no_media_sessions">There are no apps playing media!</string>
+    <string name="error_source_file_not_found">Source file not found! %s</string>
+    <string name="error_target_file_not_found">Target file not found! %s</string>
+    <string name="error_failed_to_dispatch_gesture">Failed to input gesture!</string>
+    <string name="error_failed_to_modify_system_setting">Failed to modify system setting %s!</string>
+    <string name="error_ime_disabled">You need to enable %s!</string>
+    <string name="error_failed_to_change_ime">Failed to change input method!</string>
+    <string name="error_failed_to_enable_ime">Failed to enable input method!</string>
+    <string name="error_failed_to_cycle_ime_subtype">Failed to cycle keyboard language!</string>
+    <string name="error_not_enough_ime_subtypes">The current keyboard doesn\'t have multiple languages enabled!</string>
+    <string name="error_no_camera_app">Your device has no camera app!</string>
+    <string name="error_no_device_assistant">Your device has no assistant!</string>
+    <string name="error_no_settings_app">Your device has no settings app!</string>
+    <string name="error_no_app_to_open_url">No app can open this url!</string>
+    <string name="error_not_a_directory">Not a folder! %s</string>
+    <string name="error_not_a_file">Not a file! %s</string>
+    <string name="error_directory_not_found">Directory not found! %s</string>
+    <string name="error_cant_find_sound_file">Can\'t find sound file!</string>
+    <string name="error_storage_permission_denied">Storage permission denied!</string>
+    <string name="error_matching_source_and_target_paths">The source and target can\'t be the same!</string>
+    <string name="error_no_space_left_at_target">No space left at target! %s</string>
+    <string name="error_shizuku_permission_denied">Shizuku permission is denied!</string>
+    <string name="error_shizuku_not_started">Shizuku is not started!</string>
+    <string name="error_no_file_name">This file has no name!</string>
+    <string name="error_invalid_backup">Invalid file. Must be a zip exported from Key Mapper.</string>
+    <string name="error_choose_bluetooth_devices_permission_denied">You must grant Key Mapper permission to see your paired Bluetooth devices.</string>
+    <string name="error_malformed_url">Malformed URL. Did you forget the http://?</string>
+
+    <string name="error_access_fine_location_permission_denied">Denied permission to read fine location!</string>
+    <string name="error_answer_end_phone_call_permission_denied">Denied permission to answer and end phone calls!</string>
+    <string name="error_find_nearby_devices_permission_denied">Denied permission to see paired Bluetooth devices!</string>
+    <string name="error_notifications_permission_denied">Denied permission to show notifications!</string>
+    <string name="error_read_logs_permission_denied">Denied permission to read logs!</string>
+    <string name="error_local_network_permission_denied">Denied permission to access the local network!</string>
+    <string name="error_pinch_screen_must_be_two_or_more_fingers">Must be 2 or more!</string>
+    <string name="error_pinch_screen_must_be_ten_or_less_fingers">Must be %d or less!</string>
+    <string name="error_pinch_screen_duration_must_be_more_than_zero">Must be greater than 0!</string>
+    <string name="error_pinch_screen_distance_too_low">Must be greater than 0!</string>
+    <string name="error_swipe_screen_fingercount_must_be_more_than_zero">Must be greater than 0!</string>
+    <string name="error_swipe_screen_duration_must_be_more_than_zero">Must be greater than 0!</string>
+    <string name="error_swipe_screen_must_be_ten_or_less_fingers">Must be %d or less!</string>
+
+    <string name="error_ui_element_not_found">UI element not found!</string>
+    <string name="error_shell_command_timeout">Command timed out after %1$d seconds</string>
+    <string name="error_system_bridge_disconnected">Expert Mode needs starting</string>
+    <string name="error_sms_rate_limit">Rate limit reached. You can only send once per second.</string>
+    <string name="error_media_action_unsupported">Unsupported by this app</string>
+    <!-- Error messages -->
+
+    <!-- action labels -->
+    <string name="action_toggle_wifi">Toggle WiFi</string>
+    <string name="action_enable_wifi">Enable WiFi</string>
+    <string name="action_disable_wifi">Disable WiFi</string>
+
+    <string name="action_toggle_bluetooth">Toggle Bluetooth</string>
+    <string name="action_enable_bluetooth">Enable Bluetooth</string>
+    <string name="action_disable_bluetooth">Disable Bluetooth</string>
+
+    <string name="action_volume_up">Volume up</string>
+    <string name="action_volume_down">Volume down</string>
+    <string name="action_volume_mute">Mute volume</string>
+    <string name="action_toggle_mute">Toggle mute</string>
+    <string name="action_volume_unmute">Unmute volume</string>
+    <string name="action_mute_microphone">Mute microphone</string>
+    <string name="action_unmute_microphone">Unmute microphone</string>
+    <string name="action_toggle_mute_microphone">Toggle mute microphone</string>
+    <string name="action_volume_show_dialog">Show volume dialog</string>
+    <string name="action_increase_stream">Increase stream</string>
+    <string name="action_increase_stream_formatted">Increase %s stream</string>
+    <string name="action_decrease_stream">Decrease stream</string>
+    <string name="action_decrease_stream_formatted">Decrease %s stream</string>
+    <string name="action_cycle_ringer_mode">Cycle ringer modes (Normal, Vibrate, Silent)</string>
+    <string name="action_cycle_vibrate_ring">Cycle ringer modes (Normal, Vibrate)</string>
+    <string name="action_change_ringer_mode">Change ringer mode</string>
+    <string name="action_change_ringer_mode_formatted">Change to %s mode</string>
+    <string name="action_toggle_dnd_mode">Toggle Do Not Disturb mode</string>
+    <string name="action_toggle_dnd_mode_formatted">Toggle %s only DND mode</string>
+    <string name="action_enable_dnd_mode">Enable Do Not Disturb mode</string>
+    <string name="action_enable_dnd_mode_formatted">Enable %s only DND mode</string>
+    <string name="action_disable_dnd_mode">Disable Do Not Disturb mode</string>
+
+    <string name="action_enable_auto_rotate">Enable auto rotate</string>
+    <string name="action_disable_auto_rotate">Disable auto rotate</string>
+    <string name="action_toggle_auto_rotate">Toggle auto rotate</string>
+    <string name="action_portrait_mode">Portrait mode</string>
+    <string name="action_landscape_mode">Landscape mode</string>
+    <string name="action_switch_orientation">Switch orientation</string>
+    <string name="action_cycle_rotations">Cycle through rotations</string>
+    <string name="action_cycle_rotations_formatted">Cycle through %s rotations</string>
+
+    <string name="action_toggle_mobile_data">Toggle mobile data</string>
+    <string name="action_enable_mobile_data">Enable mobile data</string>
+    <string name="action_disable_mobile_data">Disable mobile data</string>
+
+    <string name="action_toggle_hotspot">Toggle hotspot</string>
+    <string name="action_enable_hotspot">Enable hotspot</string>
+    <string name="action_disable_hotspot">Disable hotspot</string>
+
+    <string name="action_toggle_auto_brightness">Toggle auto brightness</string>
+    <string name="action_disable_auto_brightness">Disable auto brightness</string>
+    <string name="action_enable_auto_brightness">Enable auto brightness</string>
+    <string name="action_increase_brightness">Increase display brightness</string>
+    <string name="action_increase_brightness_with_percent">Increase display brightness by %d%%</string>
+    <string name="action_decrease_brightness">Decrease display brightness</string>
+    <string name="action_decrease_brightness_with_percent">Decrease display brightness by %d%%</string>
+    <string name="brightness_step_percent_label">Brightness step</string>
+    <string name="action_toggle_night_shift">Toggle night shift</string>
+    <string name="action_enable_night_shift">Enable night shift</string>
+    <string name="action_disable_night_shift">Disable night shift</string>
+
+    <string name="action_expand_notification_drawer">Expand notification drawer</string>
+    <string name="action_toggle_notification_drawer">Toggle notification drawer</string>
+    <string name="action_expand_quick_settings">Expand quick settings</string>
+    <string name="action_toggle_quick_settings">Toggle quick settings drawer</string>
+    <string name="action_collapse_status_bar">Collapse status bar</string>
+
+    <string name="action_pause_media">Pause media playback</string>
+    <string name="action_pause_media_package">Pause media playback for an app</string>
+    <string name="action_pause_media_package_formatted">Pause media for %s</string>
+
+    <string name="action_play_media">Resume media playback</string>
+    <string name="action_play_media_package">Resume media playback for an app</string>
+    <string name="action_play_media_package_formatted">Resume media for %s</string>
+
+    <string name="action_play_pause_media">Play/Pause media playback</string>
+    <string name="action_play_pause_media_package">Play/Pause media playback for an app</string>
+    <string name="action_play_pause_media_package_formatted">Play/Pause media for %s</string>
+
+    <string name="action_next_track">Next track</string>
+    <string name="action_next_track_package">Next track for an app</string>
+    <string name="action_next_track_package_formatted">Next track for %s</string>
+
+    <string name="action_previous_track">Previous track</string>
+    <string name="action_previous_track_package">Previous track for an app</string>
+    <string name="action_previous_track_package_formatted">Previous track for %s</string>
+
+    <string name="action_fast_forward">Fast forward</string>
+    <string name="action_fast_forward_package">Fast forward for an app</string>
+    <string name="action_fast_forward_package_formatted">Fast forward for %s</string>
+
+    <string name="action_rewind">Rewind</string>
+    <string name="action_rewind_package">Rewind for an app</string>
+    <string name="action_rewind_package_formatted">Rewind for %s</string>
+
+    <string name="action_stop_media">Stop media</string>
+    <string name="action_stop_media_package">Stop media for an app</string>
+    <string name="action_stop_media_package_formatted">Stop media for %s</string>
+
+    <string name="action_step_forward_media">Step media forward</string>
+    <string name="action_step_forward_media_with_duration">Step media forward (%ds)</string>
+    <string name="action_step_forward_media_package">Step media forward for an app</string>
+    <string name="action_step_forward_media_package_formatted">Step media forward for %s</string>
+    <string name="action_step_forward_media_package_with_duration_formatted">Step media forward for %1$s (%2$ds)</string>
+
+    <string name="action_step_backward_media">Step media backward</string>
+    <string name="action_step_backward_media_with_duration">Step media backward (%ds)</string>
+    <string name="action_step_backward_media_package">Step media backward for an app</string>
+    <string name="action_step_backward_media_package_formatted">Step media backward for %s</string>
+    <string name="action_step_backward_media_package_with_duration_formatted">Step media backward for %1$s (%2$ds)</string>
+
+    <string name="action_step_media_duration_checkbox">Custom seek amount</string>
+    <string name="action_step_media_duration_label">Seek by</string>
+    <string name="action_step_media_duration_value">%d secs</string>
+    <string name="action_step_media_duration_not_supported_text">Not all apps support a custom seek amount. Some apps will use their own fixed skip duration instead.</string>
+
+    <string name="action_go_back">Go back</string>
+    <string name="action_go_home">Go home</string>
+    <string name="action_open_recents">Open recents</string>
+    <string name="action_open_menu">Open menu</string>
+    <string name="action_toggle_split_screen">Toggle split screen</string>
+    <string name="action_go_last_app">Go to last app. (Double press recents)</string>
+
+    <string name="action_toggle_flashlight">Toggle flashlight</string>
+    <string name="action_enable_flashlight">Enable flashlight </string>
+    <string name="action_disable_flashlight">Disable flashlight</string>
+
+    <string name="action_toggle_flashlight_formatted">Toggle flashlight</string>
+    <string name="action_toggle_flashlight_with_strength">Toggle flashlight (%s)</string>
+    <string name="action_enable_flashlight_formatted">Enable flashlight</string>
+    <string name="action_enable_flashlight_with_strength">Enable flashlight (%s)</string>
+    <string name="action_disable_flashlight_formatted">Disable flashlight</string>
+    <string name="action_flashlight_change_strength">Change flashlight brightness</string>
+    <string name="action_flashlight_increase_strength_formatted">Brighten flashlight %s</string>
+    <string name="action_flashlight_decrease_strength_formatted">Dim flashlight %s</string>
+
+    <string name="action_toggle_front_flashlight_formatted">Toggle front flashlight</string>
+    <string name="action_toggle_front_flashlight_with_strength">Toggle front flashlight (%s)</string>
+    <string name="action_enable_front_flashlight_formatted">Enable front flashlight</string>
+    <string name="action_enable_front_flashlight_with_strength">Enable front flashlight (%s)</string>
+    <string name="action_disable_front_flashlight_formatted">Disable front flashlight</string>
+    <string name="action_front_flashlight_change_strength">Change front flashlight brightness</string>
+    <string name="action_front_flashlight_increase_strength_formatted">Brighten front flashlight %s</string>
+    <string name="action_front_flashlight_decrease_strength_formatted">Dim front flashlight %s</string>
+
+    <string name="action_nfc_enable">Enable NFC</string>
+    <string name="action_nfc_disable">Disable NFC</string>
+    <string name="action_nfc_toggle">Toggle NFC</string>
+
+    <string name="action_screenshot">Screenshot</string>
+    <string name="action_open_assistant">Launch voice assistant</string>
+    <string name="action_open_device_assistant">Launch device assistant</string>
+    <string name="action_open_camera">Open camera</string>
+
+    <string name="action_lock_device">Lock device</string>
+
+    <string name="action_secure_lock_device">Secure lock device</string>
+    <string name="action_secure_lock_device_message">You will only be able to log back in with your PIN. The fingerprint scanner and face unlock will be disabled. This is the only reliable way I have found to lock non-rooted devices before Android Pie 9.0.</string>
+
+    <string name="action_power_on_off_device">Sleep/wake device</string>
+
+    <string name="action_consume_keyevent">Do nothing</string>
+
+    <string name="action_move_cursor">Move cursor</string>
+    <string name="action_move_cursor_prev_character">Move to previous character</string>
+    <string name="action_move_cursor_next_character">Move to next character</string>
+    <string name="action_move_cursor_start_word">Move to previous word</string>
+    <string name="action_move_cursor_end_word">Move to next word</string>
+    <string name="action_move_cursor_start_line">Move to previous line</string>
+    <string name="action_move_cursor_end_line">Move to next line</string>
+    <string name="action_move_cursor_start_paragraph">Move to start of paragraph</string>
+    <string name="action_move_cursor_end_paragraph">Move to end of paragraph</string>
+    <string name="action_move_cursor_start_page">Move to start of page</string>
+    <string name="action_move_cursor_end_page">Move to end of page</string>
+
+
+    <string name="action_toggle_keyboard">Toggle keyboard</string>
+    <string name="action_toggle_keyboard_message">This action will only work if you have tapped on an input field where the keyboard is supposed to be shown.</string>
+    <string name="action_show_keyboard">Show keyboard</string>
+    <string name="action_hide_keyboard">Hide keyboard</string>
+
+    <string name="action_show_keyboard_picker">Show keyboard picker</string>
+
+    <string name="action_perform_ime_action">Keyboard enter/send</string>
+
+    <string name="action_switch_keyboard">Switch keyboard</string>
+    <string name="action_switch_keyboard_formatted">Switch to %s</string>
+    <string name="action_cycle_keyboard_language">Cycle keyboard language</string>
+    <string name="action_cycle_keyboard">Cycle through keyboards</string>
+
+    <string name="action_text_cut">Cut</string>
+    <string name="action_text_copy">Copy</string>
+    <string name="action_text_paste">Paste</string>
+    <string name="action_select_word_at_cursor">Select word at cursor</string>
+    <string name="action_select_all_text">Select all text</string>
+
+    <string name="action_open_settings">Open settings</string>
+    <string name="action_show_power_menu">Show power menu</string>
+    <string name="action_shutdown_device">Shut down device</string>
+    <string name="action_reboot_device">Restart device</string>
+
+    <string name="action_toggle_airplane_mode">Toggle airplane mode</string>
+    <string name="action_enable_airplane_mode">Enable airplane mode</string>
+    <string name="action_disable_airplane_mode">Disable airplane mode</string>
+
+    <string name="action_open_app">Launch app</string>
+    <string name="action_open_app_dialog_message">Some devices require apps to have permission before they can launch apps in the background. Tap \"Read more\" to view the instructions on our website.</string>
+    <string name="action_open_app_dialog_read_more_button">Read more</string>
+    <string name="action_open_app_dialog_ignore_button">Ignore</string>
+
+    <string name="action_open_app_dialog_title">Warning!</string>
+    <string name="action_open_app_shortcut">Launch app shortcut</string>
+    <string name="action_input_key_code">Input key code</string>
+    <string name="action_input_key_event">Input key event</string>
+
+    <string name="action_tap_screen">Tap screen</string>
+    <string name="action_swipe_screen">Swipe screen</string>
+    <string name="action_pinch_screen">Pinch screen</string>
+    <string name="action_input_text">Input text</string>
+    <string name="action_open_url">Open URL</string>
+    <string name="action_send_intent">Send intent</string>
+    <string name="action_phone_call">Start phone call</string>
+    <string name="action_answer_call">Answer phone call</string>
+    <string name="action_end_call">End phone call</string>
+    <string name="action_send_sms">Send SMS</string>
+    <string name="action_send_sms_description">Send SMS: "%s"" to %s</string>
+    <string name="action_compose_sms">Compose SMS</string>
+    <string name="action_compose_sms_description">Compose SMS: "%s" to %s</string>
+    <string name="modify_setting_description">Set setting: %1$s = %2$s</string>
+    <string name="modify_setting_type_system">System</string>
+    <string name="modify_setting_type_secure">Secure</string>
+    <string name="modify_setting_type_global">Global</string>
+    <string name="modify_setting_bottom_sheet_title">Modify setting</string>
+    <string name="action_play_sound">Play sound</string>
+    <string name="action_dismiss_most_recent_notification">Dismiss most recent notification</string>
+    <string name="action_dismiss_all_notifications">Dismiss all notifications</string>
+    <string name="action_create_notification">Show notification</string>
+    <string name="action_create_notification_description">Show notification: %1$s</string>
+    <string name="action_create_notification_title_label">Notification title</string>
+    <string name="action_create_notification_title_hint">Enter notification title</string>
+    <string name="action_create_notification_title_error">Title cannot be empty</string>
+    <string name="action_create_notification_text_label">Notification content</string>
+    <string name="action_create_notification_text_hint">Enter notification content</string>
+    <string name="action_create_notification_text_error">Content cannot be empty</string>
+    <string name="action_create_notification_timeout_checkbox">Auto-dismiss notification</string>
+    <string name="action_create_notification_timeout_label">Auto-dismiss after</string>
+    <string name="action_create_notification_timeout_value">%d seconds</string>
+    <string name="button_test_create_notification">Test</string>
+    <string name="button_testing">Testing…</string>
+    <string name="test_create_notification_result_ok">Notification shown successfully</string>
+    <string name="action_toast">Show on-screen message</string>
+    <string name="action_toast_description_short">Show short toast: %1$s</string>
+    <string name="action_toast_description_long">Show long toast: %1$s</string>
+    <string name="action_toast_message_label">Toast message</string>
+    <string name="action_toast_message_hint">Enter toast message</string>
+    <string name="action_toast_message_error">Message cannot be empty</string>
+    <string name="action_toast_duration_short">Short</string>
+    <string name="action_toast_duration_long">Long</string>
+    <string name="action_vibrate">Vibrate</string>
+    <string name="action_vibrate_description_duration">Vibrate for %1$s ms</string>
+    <string name="action_vibrate_description_predefined">Vibrate: %1$s</string>
+    <string name="vibration_effect_mode_duration">Duration</string>
+    <string name="vibration_effect_mode_predefined">Effect</string>
+    <string name="vibration_effect_mode_predefined_unsuppored">Effect (unsupported)</string>
+    <string name="vibration_effect_click">Click</string>
+    <string name="vibration_effect_double_click">Double click</string>
+    <string name="vibration_effect_heavy_click">Heavy click</string>
+    <string name="vibration_effect_tick">Tick</string>
+    <string name="action_device_controls">Device controls screen</string>
+    <string name="action_http_request">HTTP request</string>
+    <string name="action_http_request_method_label">HTTP Method</string>
+    <string name="action_http_request_description_label">Description</string>
+    <string name="action_http_request_description_empty_error">Can not be empty!</string>
+    <string name="action_http_request_url_label">URL</string>
+    <string name="action_http_request_url_empty_error">Can not be empty!</string>
+    <string name="action_http_request_malformed_url_error">Malformed URL. Did you forget the http://?</string>
+    <string name="action_http_request_body_label">Request body (optional)</string>
+    <string name="action_http_request_authorization_label">Authorization header (optional)</string>
+    <string name="action_http_request_authorization_supporting_text">You must prepend \'Bearer\' if necessary</string>
+
+    <string name="action_shell_command">Shell command</string>
+    <string name="action_shell_command_title">Shell command action</string>
+    <string name="action_shell_command_command_label">Script</string>
+    <string name="action_shell_command_command_empty_error">Script cannot be empty!</string>
+    <string name="action_shell_command_adb_shell_error">Do not put \'adb shell\'!</string>
+    <string name="action_shell_command_use_root_label">Run as root</string>
+    <string name="action_shell_command_execution_mode_standard">Standard</string>
+    <string name="action_shell_command_execution_mode_root">Root</string>
+    <string name="action_shell_command_execution_mode_adb">ADB</string>
+    <string name="action_shell_command_execution_mode_label">Execution Mode</string>
+    <string name="action_shell_command_adb_streaming_warning">ADB mode does not support streaming output</string>
+    <string name="action_shell_command_setup_expert_mode">Setup Expert Mode</string>
+    <string name="action_shell_command_setup_expert_mode_unsupported">Setup Expert Mode (Unsupported)</string>
+    <string name="action_shell_command_tab_configuration">Configuration</string>
+    <string name="action_shell_command_tab_output">Output</string>
+    <string name="action_shell_command_no_output">No output yet. Click Test to run the command.</string>
+    <string name="action_shell_command_test_button">Test</string>
+    <string name="action_shell_command_output_label">Output</string>
+    <string name="action_shell_command_testing">Executing…</string>
+    <string name="action_shell_command_test_success">Success</string>
+    <string name="action_shell_command_test_failed">Failed</string>
+    <string name="action_shell_command_exit_code">Exit code: %1$d</string>
+    <string name="action_shell_command_description_with_root">Execute with root: %s</string>
+    <string name="action_shell_command_description_with_adb">Execute with ADB: %s</string>
+    <string name="action_shell_command_description_with_standard">Execute: %s</string>
+
+    <string name="action_interact_ui_element_title">Interact with app element</string>
+    <string name="action_interact_ui_element_description">Key Mapper can detect and interact with app elements like menus, tabs, buttons and checkboxes. You need to record yourself interacting with the app so that Key Mapper knows what you want to do.</string>
+    <string name="action_interact_ui_element_start_recording">Start recording</string>
+    <string name="action_interact_ui_element_stop_recording">Stop recording (%s min left)</string>
+    <plurals name="action_interact_ui_element_elements_detected">
+        <item quantity="one">%d element detected</item>
+        <item quantity="other">%d elements detected</item>
+    </plurals>
+    <string name="action_interact_ui_element_choose_app_title">Choose the app to interact with</string>
+    <string name="action_interact_ui_element_record_again">Record again</string>
+    <string name="action_interact_ui_element_choose_element_title">Choose app element</string>
+    <string name="action_interact_ui_element_choose_element_text">Choose the element you want your key map to interact with.</string>
+    <string name="action_interact_ui_element_choose_element_not_found_subtitle">Can\'t find what you’re looking for?</string>
+    <string name="action_interact_ui_element_choose_element_not_found_text">Not all apps are compatible. For incompatible apps you can try the Tap Screen action instead.</string>
+    <string name="action_interact_ui_element_interaction_type_dropdown">Possible interactions</string>
+    <string name="action_interact_ui_element_interaction_type_dropdown_caption">Select how you want to interact with the UI element.</string>
+    <string name="action_interact_ui_element_filter_interaction_type_dropdown">Filter interaction type</string>
+    <string name="action_interact_ui_element_checkbox_additional_elements">Show additional elements</string>
+
+    <string name="action_interact_ui_element_interaction_type_any">Any</string>
+    <string name="action_interact_ui_element_interaction_type_click">Tap</string>
+    <string name="action_interact_ui_element_interaction_type_long_click">Tap and hold</string>
+    <string name="action_interact_ui_element_interaction_type_focus">Focus</string>
+    <string name="action_interact_ui_element_interaction_type_scroll_forward">Scroll forward</string>
+    <string name="action_interact_ui_element_interaction_type_scroll_backward">Scroll backward</string>
+    <string name="action_interact_ui_element_interaction_type_expand">Expand</string>
+    <string name="action_interact_ui_element_interaction_type_collapse">Collapse</string>
+    <string name="action_interact_ui_element_interaction_type_unknown">Unknown: %d</string>
+
+    <string name="action_interact_ui_element_interaction_details_title">Interaction details</string>
+    <string name="action_interact_ui_element_description_label">Description</string>
+    <string name="action_interact_ui_element_app_label">App</string>
+    <string name="action_interact_ui_element_text_label">Text/content description</string>
+    <string name="action_interact_ui_element_class_name_label">Class name</string>
+    <string name="action_interact_ui_element_tooltip_label">Tooltip/hint</string>
+    <string name="action_interact_ui_element_view_id_label">View resource ID</string>
+    <string name="action_interact_ui_element_unique_id_label">Unique ID</string>
+    <string name="action_interact_ui_element_interaction_types_label">Interaction types</string>
+
+    <string name="action_force_stop_app">Force stop app</string>
+    <string name="action_clear_recent_app">Close and clear app from recents</string>
+    <string name="action_modify_setting">Modify setting</string>
+    <string name="action_talkback_gesture">TalkBack gesture</string>
+    <string name="action_talkback_gesture_formatted">TalkBack: %s</string>
+
+    <!-- Variables -->
+    <string name="action_cat_variables">Variables</string>
+    <string name="constraint_cat_variables">Variables</string>
+    <string name="action_set_variable">Set variable</string>
+    <string name="action_modify_variable">Modify variable</string>
+    <string name="action_set_variable_add">Add %2$s to %1$s</string>
+    <string name="action_set_variable_subtract">Subtract %2$s from %1$s</string>
+    <string name="action_set_variable_set">Set %1$s to %2$s</string>
+    <string name="constraint_variable">Variable</string>
+    <string name="constraint_variable_equals">%1$s is %2$s</string>
+    <string name="constraint_variable_not_equals">%1$s is not %2$s</string>
+    <string name="constraint_variable_greater_than">%1$s is greater than %2$s</string>
+    <string name="constraint_variable_not_greater_than">%1$s is not greater than %2$s</string>
+    <string name="constraint_variable_less_than">%1$s is less than %2$s</string>
+    <string name="constraint_variable_not_less_than">%1$s is not less than %2$s</string>
+    <string name="variable_name_label">Name</string>
+    <string name="variable_value_label">Value</string>
+    <string name="variable_chip_label">%1$s = %2$s</string>
+    <string name="variable_reset_content_description">Reset %1$s</string>
+    <string name="variable_suggestions">Current variables</string>
+    <string name="variable_reset_all">Reset all values</string>
+    <string name="variable_name_error">Enter a name!</string>
+    <string name="variable_operation_add">Add</string>
+    <string name="variable_operation_subtract">Subtract</string>
+    <string name="variable_operation_set">Set</string>
+    <string name="variable_comparison_equals">Equals</string>
+    <string name="variable_comparison_greater_than">Greater than</string>
+    <string name="variable_comparison_less_than">Less than</string>
+    <string name="variable_apply_content_description">Apply to the variable now</string>
+    <string name="pick_talkback_gesture_title">Choose TalkBack gesture</string>
+    <string name="talkback_gesture_choice_label">%1$s (%2$s)</string>
+    <string name="talkback_gesture_section_1_finger">1-finger gestures</string>
+    <string name="talkback_gesture_section_2_finger">2-finger gestures</string>
+    <string name="talkback_gesture_section_3_finger">3-finger gestures</string>
+    <string name="talkback_gesture_section_4_finger">4-finger gestures</string>
+
+    <!-- TalkBack gesture action descriptions (what the gesture does) -->
+    <string name="talkback_gesture_action_one_finger_double_tap">Activate the focused item</string>
+    <string name="talkback_gesture_action_swipe_up">Move reading control up or backwards</string>
+    <string name="talkback_gesture_action_swipe_down">Move reading control down or forwards</string>
+    <string name="talkback_gesture_action_swipe_left">Previous item</string>
+    <string name="talkback_gesture_action_swipe_right">Next item</string>
+    <string name="talkback_gesture_action_swipe_up_then_down">Previous reading control</string>
+    <string name="talkback_gesture_action_swipe_down_then_up">Next reading control</string>
+    <string name="talkback_gesture_action_swipe_left_then_right">Scroll back</string>
+    <string name="talkback_gesture_action_swipe_right_then_left">Scroll forwards</string>
+    <string name="talkback_gesture_action_swipe_right_then_up">Start voice command</string>
+    <string name="talkback_gesture_action_two_finger_tap">Pause or resume speech</string>
+    <string name="talkback_gesture_action_two_finger_double_tap">Play or pause media, answer or end calls</string>
+    <string name="talkback_gesture_action_two_finger_double_tap_hold">Start or end selection mode</string>
+    <string name="talkback_gesture_action_two_finger_triple_tap">Read from focused item</string>
+    <string name="talkback_gesture_action_two_finger_triple_tap_hold">Turn speech on or off</string>
+    <string name="talkback_gesture_action_three_finger_tap">Open TalkBack menu</string>
+    <string name="talkback_gesture_action_three_finger_tap_hold">Screen search</string>
+    <string name="talkback_gesture_action_three_finger_triple_tap_hold">Tap to assign</string>
+    <string name="talkback_gesture_action_three_finger_swipe_up">Previous reading control</string>
+    <string name="talkback_gesture_action_three_finger_swipe_down">Next reading control</string>
+    <string name="talkback_gesture_action_four_finger_tap">Practice gestures</string>
+    <string name="talkback_gesture_action_four_finger_double_tap">Open tutorial</string>
+    <string name="talkback_gesture_action_four_finger_swipe_up">Previous window</string>
+    <string name="talkback_gesture_action_four_finger_swipe_down">Next window</string>
+    <string name="talkback_gesture_action_four_finger_swipe_left">Previous container</string>
+    <string name="talkback_gesture_action_four_finger_swipe_right">Next container</string>
+
+    <!-- TalkBack gesture names (how to perform the gesture) -->
+    <string name="talkback_gesture_name_one_finger_double_tap">Double-tap</string>
+    <string name="talkback_gesture_name_swipe_up">Swipe up</string>
+    <string name="talkback_gesture_name_swipe_down">Swipe down</string>
+    <string name="talkback_gesture_name_swipe_left">Swipe left</string>
+    <string name="talkback_gesture_name_swipe_right">Swipe right</string>
+    <string name="talkback_gesture_name_swipe_up_then_down">Swipe up then down</string>
+    <string name="talkback_gesture_name_swipe_down_then_up">Swipe down then up</string>
+    <string name="talkback_gesture_name_swipe_left_then_right">Swipe left then right</string>
+    <string name="talkback_gesture_name_swipe_right_then_left">Swipe right then left</string>
+    <string name="talkback_gesture_name_swipe_right_then_up">Swipe right then up</string>
+    <string name="talkback_gesture_name_two_finger_tap">Tap with 2 fingers</string>
+    <string name="talkback_gesture_name_two_finger_double_tap">Double-tap with 2 fingers</string>
+    <string name="talkback_gesture_name_two_finger_double_tap_hold">Double-tap and hold with 2 fingers</string>
+    <string name="talkback_gesture_name_two_finger_triple_tap">Triple-tap with 2 fingers</string>
+    <string name="talkback_gesture_name_two_finger_triple_tap_hold">Triple-tap and hold with 2 fingers</string>
+    <string name="talkback_gesture_name_three_finger_tap">Tap with 3 fingers</string>
+    <string name="talkback_gesture_name_three_finger_tap_hold">Tap and hold with 3 fingers</string>
+    <string name="talkback_gesture_name_three_finger_triple_tap_hold">Triple-tap and hold with 3 fingers</string>
+    <string name="talkback_gesture_name_three_finger_swipe_up">Swipe up with 3 fingers</string>
+    <string name="talkback_gesture_name_three_finger_swipe_down">Swipe down with 3 fingers</string>
+    <string name="talkback_gesture_name_four_finger_tap">Tap with 4 fingers</string>
+    <string name="talkback_gesture_name_four_finger_double_tap">Double-tap with 4 fingers</string>
+    <string name="talkback_gesture_name_four_finger_swipe_up">Swipe up with 4 fingers</string>
+    <string name="talkback_gesture_name_four_finger_swipe_down">Swipe down with 4 fingers</string>
+    <string name="talkback_gesture_name_four_finger_swipe_left">Swipe left with 4 fingers</string>
+    <string name="talkback_gesture_name_four_finger_swipe_right">Swipe right with 4 fingers</string>
+    <string name="modify_setting_key_label">Key</string>
+    <string name="modify_setting_value_label">Value</string>
+    <string name="modify_setting_key_empty_error">Setting key cannot be empty</string>
+    <string name="modify_setting_value_empty_error">Setting value cannot be empty</string>
+    <string name="modify_setting_disclaimer">Note: Simply modifying setting values may not be sufficient for the system to process the change. Some settings require additional actions or broadcasts to take effect.</string>
+    <string name="button_test_modify_setting">Test</string>
+    <string name="test_modify_setting_result_ok">Setting modified successfully</string>
+    <string name="modify_setting_grant_permission_button">Grant permission</string>
+    <string name="choose_setting_title">Choose setting</string>
+    <string name="choose_setting_empty">No settings found</string>
+    <string name="choose_existing_setting">Choose existing setting</string>
+    <!-- action labels -->
+
+    <!-- action category labels -->
+    <string name="action_cat_navigation">Navigation</string>
+    <string name="action_cat_volume">Volume</string>
+    <string name="action_cat_media">Media</string>
+    <string name="action_cat_keyboard">Keyboard</string>
+    <string name="action_cat_apps">Apps</string>
+    <string name="action_cat_input">Input</string>
+    <string name="action_cat_flashlight">Flashlight</string>
+    <string name="action_cat_connectivity">Connectivity</string>
+    <string name="action_cat_interface">Interface</string>
+    <string name="action_cat_telephony">Phone</string>
+    <string name="action_cat_display">Display</string>
+    <string name="action_cat_notifications">Notifications</string>
+    <string name="action_cat_special">Special</string>
+    <!-- action category labels -->
+
+    <!-- constraint category labels -->
+    <string name="constraint_cat_apps">Apps</string>
+    <string name="constraint_cat_media">Media</string>
+    <string name="constraint_cat_bluetooth">Bluetooth</string>
+    <string name="constraint_cat_display">Display</string>
+    <string name="constraint_cat_flashlight">Flashlight</string>
+    <string name="constraint_cat_wifi">WiFi</string>
+    <string name="constraint_cat_keyboard">Keyboard</string>
+    <string name="constraint_cat_lock">Lock</string>
+    <string name="constraint_cat_phone">Phone</string>
+    <string name="constraint_cat_power">Power</string>
+    <string name="constraint_cat_device">Device</string>
+    <string name="constraint_cat_notifications">Notifications</string>
+    <string name="constraint_cat_time">Time</string>
+    <!-- constraint category labels -->
+
+    <!--  Intent action type strings  -->
+    <string name="intent_type_bool_header">Boolean</string>
+    <string name="intent_type_bool_array_header">Boolean array</string>
+    <string name="intent_type_int_header">Integer</string>
+    <string name="intent_type_int_array_header">Integer array</string>
+    <string name="intent_type_string_header">String</string>
+    <string name="intent_type_string_array_header">String array</string>
+    <string name="intent_type_long_header">Long</string>
+    <string name="intent_type_long_array_header">Long array</string>
+    <string name="intent_type_byte_header">Byte</string>
+    <string name="intent_type_byte_array_header">Byte array</string>
+    <string name="intent_type_double_header">Double</string>
+    <string name="intent_type_double_array_header">Double array</string>
+    <string name="intent_type_char_header">Char</string>
+    <string name="intent_type_char_array_header">Char array</string>
+    <string name="intent_type_float_header">Float</string>
+    <string name="intent_type_float_array_header">Float array</string>
+    <string name="intent_type_short_header">Short</string>
+    <string name="intent_type_short_array_header">Short array</string>
+
+    <string name="intent_type_bool_example">Can only be \"true\" or \"false\"</string>
+    <string name="intent_type_bool_array_example">A comma-separated list of "true" and "false". E.g true,false,true</string>
+    <string name="intent_type_int_example">A valid Integer in the Java programming language.</string>
+    <string name="intent_type_int_array_example">A comma-separated list of valid Integers in the Java programming language. E.g 100,399</string>
+    <string name="intent_categories_example">A comma separated list. E.g category1,category2</string>
+    <string name="intent_type_string_example">Any text.</string>
+    <string name="intent_type_string_array_example">A comma separated list of strings. E.g string1,string2</string>
+    <string name="intent_type_long_example">A valid Long in the Java programming language.</string>
+    <string name="intent_type_long_array_example">A comma-separated list of valid Longs in the Java programming language. E.g 102302234234234,399083423234429</string>
+    <string name="intent_type_byte_example">A valid Byte in the Java programming language.</string>
+    <string name="intent_type_byte_array_example">A comma-separated list of valid Bytes in the Java programming language. E.g 123,3</string>
+    <string name="intent_type_double_example">A valid Double in the Java programming language.</string>
+    <string name="intent_type_double_array_example">A comma-separated list of valid Doubles in the Java programming language. E.g 1.0,3.234</string>
+    <string name="intent_type_char_example">A valid Char in the Java programming language. E.g \'a\' or \'b\'</string>
+    <string name="intent_type_char_array_example">A comma-separated list of valid Chars in the Java programming language. E.g a,b,c</string>
+    <string name="intent_type_float_example">A valid Float in the Java programming language. E.g 3.145</string>
+    <string name="intent_type_float_array_example">A comma-separated list of valid Floats in the Java programming language. E.g 1241.123</string>
+    <string name="intent_type_short_example">A valid Short in the Java programming language. E.g 2342</string>
+    <string name="intent_type_short_array_example">A comma-separated list of valid Shorts in the Java programming language. E.g 3242,12354</string>
+
+    <string name="intent_flags_example">The flags for an Intent are stored as bit flags. These flags alter how the Intent is handled. If this is blank for an Activity Intent then Key Mapper will use FLAG_ACTIVITY_NEW_TASK by default. For much more information tap \'docs\' to see the Android developers documentation.</string>
+    <!--  Intent action type strings  -->
+
+    <!--  About  -->
+    <string name="about_link_github">GitHub</string>
+    <string name="about_link_website">Website</string>
+    <string name="about_link_translations">Translations</string>
+    <string name="about_version">Version %s</string>
+    <string name="about_link_rate">Rate</string>
+    <string name="about_link_changelog">Changelog</string>
+    <string name="about_link_discord">Discord</string>
+
+    <string name="about_header_boring_stuff">Boring stuff</string>
+    <string name="about_license_title">License</string>
+    <string name="about_license_subtitle">The open source license for this app.</string>
+
+    <string name="about_privacy_policy_title">Privacy Policy</string>
+    <string name="about_privacy_policy_subtitle">We don\'t collect any personal information but here is a privacy policy saying this.</string>
+
+    <string name="about_customer_id_title">Customer ID</string>
+    <string name="about_customer_id_copied_toast">Copied customer ID</string>
+
+    <string name="about_header_our_team">Our team</string>
+
+    <string name="about_team_sds100_name" translatable="false">Seth Schroeder (sds100)</string>
+    <string name="about_team_sds100_role">Developer</string>
+    <string name="about_team_sds100_url" translatable="false">https://github.com/sds100</string>
+
+    <string name="about_team_jambl3r_name" translatable="false">Jack Ambler (jambl3r)</string>
+    <string name="about_team_jambl3r_role">User Experience Designer</string>
+    <string name="about_team_jambl3r_url" translatable="false">https://linkedin.com/in/jambl3r</string>
+
+    <string name="about_team_kekero_name" translatable="false">Katie (kekero)</string>
+    <string name="about_team_kekero_role">Translator (Polish)</string>
+    <string name="about_team_kekero_url" translatable="false">https://github.com/LoveEevee</string>
+
+    <string name="about_team_trollserver_name" translatable="false">HowToWhy</string>
+    <string name="about_team_trollserver_url" translatable="false">https://youtube.com/channel/UCljg1FH1B_ju2D_NfqAYjDw</string>
+    <string name="about_team_trollserver_role">Translator (Czech)</string>
+
+    <string name="about_team_bydario_name" translatable="false">Darío B. C. (bydariogamer)</string>
+    <string name="about_team_bydario_url" translatable="false">https://github.com/bydariogamer</string>
+    <string name="about_team_bydario_role">Translator (Spanish)</string>
+    <!--  About  -->
+
+    <!-- Support screen -->
+    <string name="support_key_mapper_title">Support Key\u00A0Mapper\u00A0❤️</string>
+    <string name="support_key_mapper_subtitle">Loved by thousands of gamers and enthusiasts</string>
+
+    <string name="paywall_bundle_thank_you_title">Thank you!</string>
+    <string name="paywall_bundle_thank_you_body">You have bought Floating Buttons and Assistant trigger.</string>
+    <string name="paywall_bundle_thank_you_open_source_body">Key Mapper is largely open source, and stays that way thanks to people who chip in. We’d rather offer optional purchases that genuinely help you than fill the app with ads or plug in trackers that harvest your data.</string>
+    <string name="paywall_bundle_thank_you_help_body">We’re happy to help you solve any problems and learn how to use the features.</string>
+    <string name="paywall_bundle_thank_you_discord_button">Ask for help in Discord</string>
+    <string name="paywall_bundle_thank_you_video_button">Watch the Floating Buttons video</string>
+    <string name="paywall_bundle_thank_you_email_button">Email us</string>
+
+    <string name="customer_email_subject_bundle_thank_you" translatable="false">Key Mapper Pro help</string>
+    <string name="customer_email_body_bundle_thank_you" translatable="false">You can ask us any questions.\n\nAre you requesting a refund?\n\nPlease go to the Google Play Store app to find your payment receipt. Once you find the receipt, include the Transaction ID (starting with GPA) in this email.\n\nMy Transaction ID:</string>
+    <string name="support_key_mapper_sub_subtitle">Your support keeps Key Mapper alive</string>
+    <string name="support_key_mapper_quote_attribution">Google Play reviewer</string>
+    <string name="support_key_mapper_quote_1">Floating buttons is a game changer!</string>
+    <string name="support_key_mapper_quote_2">Floating buttons is worth it!</string>
+    <string name="support_key_mapper_quote_3">Floating buttons is a brilliant addition.</string>
+    <string name="support_key_mapper_quote_4">An essential part of my phone experience.</string>
+    <string name="support_key_mapper_quote_5">I\'ve been enjoying the floating buttons feature.</string>
+    <string name="pay_once_unlock_forever">Pay once, unlock forever</string>
+    <string name="watch_video_button">Watch video</string>
+    <string name="buy_now_button">Unlock for just %s</string>
+    <string name="learn_more_button">Learn more</string>
+
+    <string name="on_screen_floating_buttons_title">On-screen floating buttons</string>
+    <string name="on_screen_floating_buttons_description">Your screen, your controls—gaming and daily driver workflows in one add-on.</string>
+    <!-- Paywall “floating buttons” checklist: [lead] bold in UI, then body. -->
+    <string name="feature_floating_paywall_check_games_lead">Works in games:</string>
+    <string name="feature_floating_paywall_check_games_body">keep your favourite actions one tap away while you play.</string>
+    <string name="feature_floating_paywall_check_lock_screen_lead">Works on your lock screen:</string>
+    <string name="feature_floating_paywall_check_lock_screen_body">access shortcuts without unlocking your phone.</string>
+    <string name="feature_floating_paywall_check_customise_lead">Customise placement + look:</string>
+    <string name="feature_floating_paywall_check_customise_body">drag where you want, adjust size and opacity.</string>
+    <string name="paywall_more_addons_section_title">More add-ons</string>
+    <string name="paywall_try_risk_free_1">Try it risk-free.\ </string>
+    <string name="paywall_try_risk_free_2">Contact us</string>
+    <string name="paywall_try_risk_free_3">\ if you\'re not satisfied.</string>
+
+    <string name="paywall_bonus_assistant_trigger">Bonus: Assistant Trigger included</string>
+    <string name="paywall_support_more_title">Or buy us a coffee/lunch. All options unlock everything.</string>
+    <string name="paywall_support_more_body">Buy us a coffee or lunch. All options unlock everything.</string>
+    <string name="paywall_tip_jar_title">Tip jar</string>
+    <string name="paywall_restore_purchases_button">Restore purchases</string>
+    <string name="paywall_restore_purchases_prompt">Already purchased?\ </string>
+    <string name="paywall_restore_purchases_link">Restore</string>
+    <string name="paywall_buy_me_a_coffee">Coffee</string>
+    <string name="paywall_buy_me_lunch">Lunch</string>
+    <string name="paywall_support_button_coffee">☕️ Coffee · %1$s</string>
+    <string name="paywall_support_button_coffee_consumed">☕️ Coffee · %1$s (%2$d given)</string>
+    <string name="paywall_support_button_lunch">🥪 Lunch · %1$s</string>
+    <string name="paywall_support_button_lunch_consumed">🥪 Lunch · %1$s (%2$d given) </string>
+    <string name="paywall_buy_bundle_button">Buy bundle (%1$s)</string>
+    <string name="paywall_support_more_show_options">Buy us a coffee or lunch</string>
+    <string name="paywall_support_more_hide_options">Hide</string>
+
+    <string name="side_key_assistant_trigger_title">Side key &amp; Assistant trigger</string>
+    <string name="side_key_assistant_trigger_description">Useless side button? Remap the assistant button or your device\'s side key shortcut to whatever you want!</string>
+    <string name="feature_screen_off">Screen off</string>
+    <string name="feature_bixby">Bixby</string>
+    <string name="feature_gemini">Gemini</string>
+
+    <!-- Advanced triggers -->
+    <string name="assistant_activity_name">Key Mapper: Side Key</string>
+    <string name="assistant_any_trigger_name">Any assistant</string>
+    <string name="assistant_device_trigger_name">Side key/power button</string>
+    <string name="assistant_voice_trigger_name">Voice assistant</string>
+    <string name="trigger_error_assistant_not_purchased">You must purchase the side key trigger feature.</string>
+    <string name="trigger_error_floating_buttons_not_purchased">You must purchase floating buttons.</string>
+    <string name="trigger_error_floating_button_deleted">Button was deleted.</string>
+    <string name="trigger_error_floating_button_deleted_title">Floating button</string>
+    <string name="trigger_error_product_verification_failed">Purchase can not be verified. Do you have an internet connection?</string>
+
+    <!--  Purchasing  -->
+    <string name="unlock_product_button">Unlock (%s)</string>
+    <string name="use_product_button">Use</string>
+    <string name="loading_product_button">Loading…</string>
+    <string name="purchased_product_label">Purchased!</string>
+    <string name="retry_loading_price_button">Retry fetching price</string>
+    <string name="purchasing_error_cancelled">Purchase canceled.</string>
+    <string name="purchasing_error_not_implemented">This requires a paid feature that can only be bought by downloading Key Mapper from Google Play.</string>
+    <string name="purchasing_error_network">Network error encountered. Do you have an internet connection?</string>
+    <string name="purchasing_error_product_not_found">This product was not found.</string>
+    <string name="purchasing_error_store_problem">Google Play encountered an error.</string>
+    <string name="purchasing_error_payment_pending">We are waiting for confirmation from Google Play that your purchase was successful. Reopen the Key\u00A0Mapper app when your card has been successfully charged.</string>
+    <string name="purchasing_error_purchase_invalid">Invalid purchase.</string>
+    <string name="purchasing_pending_error_dialog_title">Payment pending</string>
+    <string name="purchasing_error_dialog_title">Something went wrong 😕</string>
+    <string name="purchasing_error_dialog_button_retry">Retry</string>
+    <string name="purchasing_contact_developer_button">Contact developer</string>
+    <string name="purchasing_restore_success_message">Your purchases have been restored!</string>
+    <string name="purchasing_restore_none_found_dialog_title">No purchases found</string>
+    <string name="purchasing_restore_none_found_dialog_message">There are no Key Mapper purchases for the Google account that this device is signed in to. Check that you are signed in to the same Google account that you bought Key Mapper with.\n\nIf you are, please get in touch and include the order ID from your Google Play purchase confirmation email. You can find your customer ID on the About screen.</string>
+    <string name="purchasing_error_assistant_not_purchased_home_screen">You must purchase the side key trigger feature! Tap on the key map and then purchase it by clicking on the shop.</string>
+    <string name="purchasing_error_floating_buttons_not_purchased_home_screen">You must purchase the floating buttons feature! Tap on the key map and then purchase it by clicking on the shop.</string>
+    <string name="purchasing_contact_email" translatable="false">contact@keymapper.app</string>
+    <string name="customer_email_subject_pro" translatable="false">Key Mapper Pro query</string>
+    <string name="customer_email_subject_refund" translatable="false">Unsatisfied with Key Mapper</string>
+    <string name="customer_email_body_refund" translatable="false">To request a refund, please go to the Google Play Store app to find your payment receipt. Once you find the receipt, include the Transaction ID (starting with GPA) in this email.\n\nMy Transaction ID:</string>
+    <string name="customer_email_subject_bug_report" translatable="false">Key Mapper Bug report</string>
+    <string name="customer_email_body" translatable="false">Please fill the following information so I can help you.\n\n1. Device model: %s\n2. Android version: %s\n3. Key Mapper version: %s\n4. Key maps (make a backup in the home screen menu)\n5. Screenshot of Key Mapper home screen\n6. Describe the problem you are having</string>
+    <string name="purchasing_not_implemented_bottom_sheet_text">The advanced triggers are paid feature but you downloaded the FOSS build of Key Mapper that does not include this closed source module or Google Play billing. Please download Key Mapper from Google Play to get access to this feature.</string>
+    <string name="customer_email_subject_foss_support" translatable="false">Key Mapper FOSS support</string>
+    <string name="foss_advanced_triggers_support_body_main">Floating Buttons and Assistant trigger aren\'t available in this FOSS build.\n\nYou can still support development on Ko-fi.</string>
+    <string name="foss_advanced_triggers_support_contact_prefix">If you donate and later get Google Play on another device,\ </string>
+    <string name="foss_advanced_triggers_support_contact_link">contact us</string>
+    <string name="foss_advanced_triggers_support_contact_suffix">\ and we will give you the paid features so you do not need to pay again.</string>
+    <string name="foss_advanced_triggers_support_values">Your support helps keep Key Mapper largely open source, without ads or tracking. We don\'t sell your personal data.</string>
+    <string name="foss_advanced_triggers_support_perks">Donations help fund Android compatibility updates, bug fixes and maintenance, improvements and documentation, and keeping the project sustainable.</string>
+    <string name="foss_advanced_triggers_kofi_button">Support on Ko-fi</string>
+    <string name="purchasing_download_key_mapper_from_google_play">Download Play build</string>
+
+    <!-- No keys recorded bottom sheet -->
+    <string name="no_keys_recorded_bottom_sheet_title">Button not detected?</string>
+    <string name="no_keys_recorded_bottom_sheet_text">You can try using the Key Mapper GUI Keyboard app to record your trigger instead of the accessibility service.</string>
+    <string name="no_keys_recorded_setup_complete_text">Setup complete! Tap \'Done\' and try recording your trigger again. If it doesn’t work then Android will not let it be remapped 🫤.</string>
+
+    <!--  Floating buttons  -->
+    <string name="floating_menu_tooltip_1">Tap </string>
+    <string name="floating_menu_tooltip_2"> to show/hide this menu.</string>
+    <string name="floating_menu_tooltip_3">You can place buttons in any app, even the lock screen.</string>
+    <string name="floating_menu_tooltip_dismiss">Dismiss</string>
+    <string name="floating_menu_help">Help</string>
+    <string name="floating_menu_switch_layout">Switch layout</string>
+    <string name="floating_menu_add_button">Add button</string>
+    <string name="floating_menu_done_button">Go back</string>
+    <string name="floating_menu_hide_buttons">Hide buttons</string>
+    <string name="floating_menu_show_buttons">Show buttons</string>
+    <string name="floating_button_menu_delete">Delete</string>
+    <string name="floating_button_menu_configure">Configure</string>
+    <string name="floating_button_menu_use_trigger">Use trigger</string>
+    <string name="floating_button_config_delete_button">Delete</string>
+    <string name="floating_button_config_button_text_label">Button text (optional) (Tip: use an emoji)</string>
+    <string name="floating_button_config_button_size_label">Button size:</string>
+    <string name="floating_button_config_border_opacity_label">Border opacity:</string>
+    <string name="floating_button_config_background_opacity_label">Background opacity:</string>
+    <string name="floating_button_config_cancel_button">Cancel</string>
+    <string name="floating_button_config_done_button">Done</string>
+    <string name="floating_button_config_show_over_status_bar">Show over notification panel</string>
+    <string name="floating_button_config_show_over_input_method">Show over keyboard</string>
+    <string name="floating_button_config_lock_position">Lock in position</string>
+    <string name="floating_buttons_product_title">Floating buttons</string>
+    <string name="floating_buttons_product_description">Floating buttons display over the apps you want. They work just like real buttons, and you can place, style, and map them however you like.</string>
+    <string name="floating_button_text_key_map_list_item">Floating button %s (%s)</string>
+    <string name="floating_button_text_key_map_list_item_empty">Floating button (no text) (%s)</string>
+    <string name="deleted_floating_button_text_key_map_list_item">Deleted floating button</string>
+    <string name="tip_caps_lock_expert_mode_title">Better Caps Lock compatibility</string>
+    <string name="tip_caps_lock_expert_mode_text">Expert Mode provides better compatibility for Caps Lock remapping. Tap \'Use Expert Mode\' and record it again.</string>
+    <string name="tip_caps_lock_expert_mode_button">Use Expert Mode</string>
+    <string name="tip_volume_buttons_expert_mode_title">Screen off remapping?</string>
+    <string name="tip_volume_buttons_expert_mode_text">Any trigger can now work when the screen is off for free with Expert Mode! You will need to record it again.</string>
+    <string name="tip_volume_buttons_expert_mode_button">Use Expert Mode</string>
+    <string name="tip_screen_pinning_title">App pinning warning</string>
+    <string name="tip_screen_pinning_text">Using the back button as a trigger may conflict with app pinning, causing a black screen on unlock. A reboot will fix it.</string>
+    <string name="tip_ime_detection_title">Keyboard icon</string>
+    <string name="tip_ime_detection_text">The ⌨ symbol means you must use the Key Mapper input method for this trigger to work due to an Android restriction.</string>
+    <string name="tip_ringer_mode_title">Ringer mode actions</string>
+    <string name="tip_ringer_mode_text">Consider using Expert Mode for ringer mode actions to avoid conflicts with Do Not Disturb settings.</string>
+    <string name="tip_ringer_mode_button">Use Expert Mode</string>
+    <string name="tip_key_code_dedicated_action_title">Use a dedicated action instead</string>
+    <string name="tip_key_code_dedicated_action_text">This will not work as you expect. Use the \"%1$s\" action instead.</string>
+    <string name="tip_key_code_dedicated_action_button">Replace action</string>
+    <string name="trigger_constraints_tip_title">Limit to specific apps?</string>
+    <string name="trigger_constraints_tip_text">Add constraints in the Constraints tab.</string>
+    <string name="choose_floating_layout_title">Choose a layout</string>
+    <string name="bottom_app_bar_back_content_description">Back</string>
+    <string name="bottom_app_bar_help_content_description">Help</string>
+    <string name="floating_menu_done_dialog_title">Need some help?</string>
+    <string name="floating_menu_done_dialog_create_button">Create button</string>
+    <string name="floating_menu_done_dialog_choose_button">Choose button</string>
+    <string name="floating_menu_done_dialog_quit_button">Quit</string>
+    <string name="floating_menu_done_dialog_text_no_buttons">You need to create a floating button before you can use it as a trigger.</string>
+    <string name="floating_menu_done_dialog_text_buttons">You need to choose one floating button to use as a trigger.</string>
+    <string name="floating_button_trigger_option_configure_button">Configure button</string>
+    <string name="floating_button_trigger_option_edit_layout">Edit layout</string>
+    <string name="floating_buttons_product_min_api_error">Requires Android 11 or newer.</string>
+
+    <!-- Home screen -->
+    <string name="sort_bottom_sheet_trigger">Trigger</string>
+    <string name="sort_bottom_sheet_actions">Actions</string>
+    <string name="sort_bottom_sheet_constraints">Constraints</string>
+    <string name="sort_bottom_sheet_options">Options</string>
+    <string name="sort_bottom_sheet_enabled">Enabled</string>
+    <string name="sort_bottom_sheet_name">Name</string>
+    <string name="home_nav_bar_key_maps">Key maps</string>
+    <string name="home_nav_bar_floating_buttons">Floating buttons</string>
+    <string name="home_fab_new_key_map">New key map</string>
+    <string name="home_fab_new_floating_layout">New layout</string>
+    <string name="home_key_map_list_footer_text">Tap a key map to configure it.\nLong press for more options.</string>
+    <string name="home_key_map_list_empty">Create a key map!\n\nA key map is a rule to tell your device what to do when a button is pressed.</string>
+    <string name="home_floating_layouts_promo_title">Don’t have enough buttons?</string>
+    <string name="home_floating_layouts_promo_subtitle">Make your own!</string>
+    <string name="home_floating_layouts_promo_text">Floating buttons display over the apps you want. They work just like real buttons, and you can place, style, and map them however you like.</string>
+    <string name="home_floating_layouts_hide_promo_button">Hide</string>
+    <string name="home_floating_layouts_empty_title">Thank you for supporting Key\u00A0Mapper\u00A0❤️!</string>
+    <string name="home_floating_layouts_empty_text">Create your first layout!</string>
+    <string name="home_floating_layouts_explanation">Layouts let you organize floating buttons into groups. They do not affect which buttons can be shown. Any button from any layout can be shown at the same time.</string>
+    <string name="home_floating_layouts_edit_name_content_description">Change name of layout %s</string>
+    <string name="home_floating_layouts_delete_content_description">Delete layout %s</string>
+    <string name="home_floating_layouts_floating_buttons_subtitle">Floating buttons</string>
+    <string name="home_floating_layouts_no_floating_buttons_subtitle">No buttons</string>
+    <string name="home_floating_layouts_edit_buttons_button">Edit buttons</string>
+    <string name="home_floating_layouts_add_buttons_button">Add buttons</string>
+    <string name="home_floating_layouts_name_dialog_title">Change layout name</string>
+    <string name="home_floating_layouts_name_dialog_save">Save</string>
+    <string name="home_floating_layouts_name_dialog_empty_error">Name can not be empty!</string>
+    <string name="home_floating_layouts_name_dialog_unique_error">Name must be unique!</string>
+    <string name="home_floating_layouts_name_delete_dialog_title">Delete %s</string>
+    <string name="home_floating_layouts_name_delete_dialog_text">Are you sure you want to delete this layout of floating buttons?</string>
+    <string name="home_floating_layouts_name_delete_yes">Yes, delete</string>
+    <string name="home_floating_layouts_name_delete_cancel">Cancel</string>
+    <string name="home_floating_layouts_hide_dialog_title">Hide floating layouts</string>
+    <string name="home_floating_layouts_hide_dialog_text">You can find Floating Buttons in the Shop button when creating a trigger.</string>
+    <string name="home_floating_layouts_app_bar_title">Floating buttons</string>
+    <string name="home_app_bar_menu">Menu</string>
+    <string name="home_app_bar_sort">Sort</string>
+    <string name="home_app_bar_more">More</string>
+    <string name="home_app_bar_help">Help</string>
+    <string name="home_app_bar_whats_new">What\'s New</string>
+    <string name="home_app_bar_select_all">Select all</string>
+    <string name="home_app_bar_deselect_all">Deselect all</string>
+    <string name="home_app_bar_cancel_selecting">Stop selecting</string>
+    <string name="home_app_bar_pop_group">Go up a group</string>
+    <string name="home_app_bar_status_paused">Paused</string>
+    <plurals name="home_app_bar_status_warnings">
+        <item quantity="one">1 warning</item>
+        <item quantity="other">%d warnings</item>
+    </plurals>
+    <string name="home_app_bar_status_running">Running</string>
+    <string name="home_menu_settings">Settings</string>
+    <string name="home_menu_delete_group">Delete group</string>
+    <string name="home_menu_about">About</string>
+    <string name="home_menu_report_bug">Report bug</string>
+    <string name="home_menu_export">Export all</string>
+    <string name="home_menu_import">Import</string>
+    <string name="home_menu_input_method_picker">Choose keyboard</string>
+    <string name="home_importing_snackbar">Importing…</string>
+    <string name="home_importing_finished_snackbar">Importing successful!</string>
+    <string name="home_exporting_snackbar">Exporting…</string>
+    <string name="home_export_error_snackbar">Failed: %s</string>
+    <string name="home_export_finished_downloads_snackbar">Saved %s to Downloads</string>
+    <string name="home_import_choose_backup_dialog_title">Choose a backup</string>
+    <string name="home_import_no_backups_found_in_downloads">No previous Key Mapper backups found in Downloads. Export a backup on this device first, then it will appear here.</string>
+    <string name="home_import_grant_full_access_button">Grant access to see files from other apps</string>
+    <string name="import_dialog_title_loading">Loading file…</string>
+    <string name="import_dialog_title_success">Import successful!</string>
+    <string name="import_dialog_title_importing">Importing…</string>
+    <string name="import_dialog_title_error">Error</string>
+    <string name="import_dialog_button_launch_key_mapper">Open app</string>
+    <plurals name="home_importing_dialog_title">
+        <item quantity="one">Importing 1 key map</item>
+        <item quantity="other">Importing %d key maps</item>
+    </plurals>
+    <string name="home_importing_dialog_text">Would you like to replace all your existing key maps or append them to the list?</string>
+    <string name="home_importing_dialog_cancel">Cancel</string>
+    <string name="home_importing_dialog_dismiss">Dismiss</string>
+    <string name="home_importing_dialog_append">Append</string>
+    <string name="home_importing_dialog_replace">Replace</string>
+    <string name="home_multi_select_duplicate">Duplicate</string>
+    <string name="home_multi_select_delete">Delete</string>
+    <string name="home_multi_select_export">Export</string>
+    <string name="home_enabled_key_maps_enabled">Enabled</string>
+    <string name="home_enabled_key_maps_disabled">Disabled</string>
+    <string name="home_enabled_key_maps_mixed">Mixed</string>
+    <string name="home_move_to_group">Move to group</string>
+
+    <plurals name="home_key_maps_delete_dialog_title">
+        <item quantity="one">Delete 1 key map</item>
+        <item quantity="other">Delete %d key maps</item>
+    </plurals>
+    <string name="home_key_maps_delete_dialog_text">Are you sure you want to delete these key maps?</string>
+    <string name="home_key_maps_delete_yes">Yes, delete</string>
+    <string name="home_key_maps_delete_cancel">Cancel</string>
+    <string name="home_export_share_sheet_save_to_files">Save to files</string>
+
+    <string name="home_new_group_button">New group</string>
+    <string name="home_new_subgroup_button">New subgroup</string>
+    <string name="home_new_view_all_groups_button">View all</string>
+    <string name="home_new_hide_groups_button">Hide</string>
+    <string name="home_group_constraints_title">Group constraints</string>
+    <string name="home_group_new_constraint_button">New constraint</string>
+    <string name="home_group_delete_constraint_button">Delete group constraint</string>
+    <string name="home_group_invert_constraint_hint">Tap a constraint to invert it</string>
+    <string name="home_this_group_button">This group</string>
+
+    <!-- Trigger screen -->
+    <string name="trigger_key_list_item_remove">Remove</string>
+    <string name="trigger_key_list_item_edit">Edit</string>
+    <string name="trigger_key_options_title">Trigger key options</string>
+    <string name="trigger_key_device_header">Device</string>
+    <string name="trigger_key_assistant_type_header">Assistant type</string>
+    <string name="trigger_key_fingerprint_gesture_type_header">Fingerprint gesture type</string>
+    <string name="trigger_key_click_types_header">Click type</string>
+    <string name="trigger_key_shortcut_use_floating_button">Use floating button</string>
+    <string name="trigger_key_shortcut_use_fingerprint_gesture">Use fingerprint gesture</string>
+    <string name="trigger_key_shortcut_use_assistant">Use side key trigger</string>
+    <string name="trigger_key_shortcut_add_floating_button">Floating button</string>
+    <string name="trigger_key_shortcut_add_assistant">Side key trigger</string>
+    <string name="trigger_key_shortcut_add_fingerprint_gesture">Fingerprint gesture</string>
+    <string name="trigger_key_floating_button_description">Floating button: %s</string>
+    <string name="trigger_key_floating_button_description_empty">Floating button (no text)</string>
+    <string name="trigger_key_fingerprint_gesture_up">Swipe up fingerprint reader</string>
+    <string name="trigger_key_fingerprint_gesture_down">Swipe down fingerprint reader</string>
+    <string name="trigger_key_fingerprint_gesture_left">Swipe left fingerprint reader</string>
+    <string name="trigger_key_fingerprint_gesture_right">Swipe right fingerprint reader</string>
+    <string name="trigger_key_unknown_key_code">Key code %d</string>
+    <string name="trigger_key_unknown_scan_code">Scan code %d</string>
+    <string name="trigger_key_scan_code_detection_flag">Scan code</string>
+    <string name="trigger_scan_code_detection_explanation">Keys can be identified by either a \'key code\' or a \'scan code\'. A scan code is more unique than a key code but your trigger may not work on other devices. We recommend using key codes.</string>
+    <string name="trigger_use_key_code_button_disabled">Unknown key code</string>
+    <string name="trigger_use_key_code_button_enabled">Use key code %d</string>
+    <string name="trigger_use_scan_code_button_enabled">Use scan code %d</string>
+    <string name="trigger_use_scan_code_button_disabled">No scan code saved</string>
+    <string name="trigger_record_with_expert_mode">Use Expert Mode</string>
+    <string name="trigger_list_add_more_button">Add more</string>
+
+    <!--  Action screen  -->
+    <string name="action_list_item_remove">Remove</string>
+    <string name="action_list_item_edit">Edit</string>
+    <string name="action_list_item_test">Test</string>
+    <string name="action_list_item_expand">Expand</string>
+    <string name="action_list_item_collapse">Collapse</string>
+    <string name="action_list_item_rename">Rename</string>
+    <string name="action_list_item_duplicate">Duplicate</string>
+    <string name="action_list_add_delay">Add delay</string>
+    <string name="action_list_delay_remove">Remove</string>
+    <string name="action_list_no_repeat">No repeat</string>
+    <string name="action_list_no_burst">No burst</string>
+    <string name="action_list_burst">Burst %dx</string>
+    <string name="action_list_no_hold_down">No hold down</string>
+    <string name="action_list_hold_down_duration">Hold down for %dms</string>
+    <string name="actions_recyclerview_placeholder">Add actions to set what the key map should do once triggered.</string>
+    <string name="recently_used_actions">Recently used actions</string>
+    <string name="action_options_title">Action options</string>
+    <string name="slider_reset_content_description">Reset</string>
+    <string name="slider_default_button">Default: %s</string>
+    <string name="choose_action_title">Choose an action</string>
+    <string name="search_placeholder">Search…</string>
+    <string name="action_list_empty">Nothing here!</string>
+    <string name="action_list_explanation_header">Run these actions when you trigger the key map:</string>
+    <string name="action_repeat_rate_warning">Repeating under 20 ms can lag! Adjust for your device and game.</string>
+    <string name="action_options_custom_name_dialog_title">Action name</string>
+    <string name="action_options_type_header">%s options</string>
+    <string name="action_options_customize">Customize</string>
+    <string name="action_options_swap">Swap action</string>
+    <string name="action_options_repeat_header">Repeat options</string>
+    <string name="action_options_repeat_description">This action can be set to repeat multiple times for one trigger.</string>
+    <string name="action_options_dont_repeat">Don\'t repeat</string>
+    <string name="action_options_repeat_limit_reached">Repeat a fixed number of times</string>
+    <string name="action_options_repeat_until_released">Repeat continuously until the trigger is released</string>
+    <string name="action_options_repeat_until_released_unavailable">Not available for side key, assistant or fingerprint gesture triggers!</string>
+    <string name="action_options_repeat_until_pressed_again">Repeat continuously until the trigger is pressed again</string>
+    <string name="action_options_repeat_delay">Before repeating, wait…</string>
+    <string name="action_options_repeat_rate">Then repeat this action every…</string>
+    <string name="action_options_repeat_limit">Maximum repeat limit</string>
+    <string name="action_options_burst_header">Burst options</string>
+    <string name="action_options_burst_description">The action can be performed multiple times in a row in a rapid-fire burst.</string>
+    <string name="action_options_burst_description_repeat">Every time the action repeats, it can be performed multiple times in a row in a rapid-fire burst.</string>
+    <string name="action_options_burst_size">Burst size</string>
+    <string name="action_options_hold_down_header">Hold down options</string>
+    <string name="action_options_hold_down_description">This action can be held down instead of being pressed and released immediately.</string>
+    <string name="action_options_hold_down_description_repeat">This action can be set to be held down for a period of time, regardless of how long you press the trigger.</string>
+    <string name="action_options_dont_hold_down">Don\'t hold down</string>
+    <string name="action_options_hold_down_period">Hold down for a period of time</string>
+    <string name="action_options_hold_down_until_released">Hold down until the trigger is released</string>
+    <string name="action_options_hold_down_until_pressed_again">Hold down until the trigger is pressed again</string>
+    <string name="action_options_delay_header">Delay options</string>
+
+    <string name="action_config_flashlight_choose_side">Choose side</string>
+    <string name="action_config_flashlight_brightness">Brightness</string>
+    <string name="action_config_flashlight_brightness_min">Min</string>
+    <string name="action_config_flashlight_brightness_half">Half</string>
+    <string name="action_config_flashlight_brightness_max">Max</string>
+    <string name="action_config_flashlight_brightness_test">Test</string>
+    <string name="action_config_flashlight_brightness_unsupported_android_version">Requires Android 13 or newer.</string>
+    <string name="action_config_flashlight_brightness_unsupported">This device does not let you change the brightness.</string>
+    <string name="action_config_flashlight_brightness_factor">Brightness change</string>
+
+    <string name="action_config_volume_stream">Volume stream</string>
+    <string name="action_config_volume_stream_default">Default (system controlled)</string>
+    <string name="action_config_volume_options">Options</string>
+
+    <string name="choose_action_group_unsupported">Unsupported</string>
+    <string name="choose_constraint_group_unsupported">Unsupported</string>
+
+    <!--  Constraint screen  -->
+    <string name="constraints_recyclerview_placeholder">Add constraints if you want key maps to only work in some situations.</string>
+    <string name="recently_used_constraints">Recently used constraints</string>
+    <string name="constraint_list_item_remove">Remove</string>
+    <string name="constraint_list_item_edit">Edit</string>
+    <string name="constraint_list_explanation">This key map will only run if these constraints are met.</string>
+    <string name="constraint_not">NOT</string>
+    <string name="constraint_not_title">NOT %s</string>
+    <string name="constraint_list_item_not">Invert constraint with NOT</string>
+    <string name="constraint_group_title_single">Single constraint</string>
+    <plurals name="constraint_group_title_and">
+        <item quantity="one">%d AND constraint</item>
+        <item quantity="other">%d AND constraints</item>
+    </plurals>
+    <plurals name="constraint_group_title_or">
+        <item quantity="one">%d OR constraint</item>
+        <item quantity="other">%d OR constraints</item>
+    </plurals>
+    <string name="constraint_group_explanation_single">This constraint must be met:</string>
+    <string name="constraint_group_explanation_and">All of these constraints must be met at the same time:</string>
+    <string name="constraint_group_explanation_or">At least one of these constraints must be met:</string>
+    <string name="constraint_group_expand">Expand constraint group</string>
+    <string name="constraint_group_collapse">Collapse constraint group</string>
+    <string name="constraint_group_add_constraint">Add constraint to group</string>
+    <string name="constraint_group_delete">Delete constraint group</string>
+    <string name="constraint_group_rename_hint">Group name</string>
+    <string name="constraint_group_rename">Rename constraint group</string>
+    <string name="constraint_groups_mode_title">Combine groups with</string>
+    <string name="choose_constraint_title">Choose a constraint</string>
+
+    <!--  Groups  -->
+    <string name="default_group_name">Untitled group</string>
+    <string name="home_app_bar_edit_group_name">Edit group name</string>
+    <string name="home_app_bar_save_group_name">Save group name</string>
+    <string name="home_app_bar_group_name_unique_error">Name must be unique!</string>
+    <string name="home_groups_breadcrumb_home">Home</string>
+    <string name="home_delete_group_button">Delete group</string>
+    <string name="home_key_maps_delete_group_dialog_title">Delete group %s</string>
+    <string name="home_key_maps_delete_group_dialog_text">Are you sure you want to delete this group? All the key maps in this group and its subgroups will also be deleted!</string>
+    <string name="home_key_maps_delete_group_yes">Yes, delete</string>
+    <string name="home_key_maps_delete_group_cancel">Cancel</string>
+    <plurals name="home_groups_inherited_constraints">
+        <item quantity="one">+%d inherited constraint</item>
+        <item quantity="other">+%d inherited constraints</item>
+    </plurals>
+
+
+    <!--  Expert Mode  -->
+    <string name="expert_mode_app_bar_title">Expert Mode</string>
+    <string name="expert_mode_setup_title">Setup</string>
+    <string name="expert_mode_warning_title">Important!</string>
+    <string name="expert_mode_warning_text">Remapping buttons with Expert Mode is dangerous and can cause them to stop working if you remap them incorrectly.\n\nIf you make a mistake, you may need to force restart your device by holding down the power and volume buttons for 30 seconds — consult your device\'s manual or the internet for how to do this.</string>
+    <string name="expert_mode_warning_understand_button_countdown">%d…</string>
+    <string name="expert_mode_warning_understand_button_not_completed">I understand</string>
+    <string name="expert_mode_warning_understand_button_completed">Understood</string>
+    <string name="expert_mode_set_up_title">Set up</string>
+    <string name="expert_mode_root_detected_title">Root detected</string>
+    <string name="expert_mode_root_detected_text">You can skip the set up process by giving Key Mapper root permission. This will let Key Mapper auto start Expert Mode without having to wait for a WiFi connection as well.</string>
+    <string name="expert_mode_root_detected_button_start_service">Start Expert Mode</string>
+    <string name="expert_mode_shizuku_detected_title">Shizuku detected</string>
+    <string name="expert_mode_shizuku_detected_text">You can skip the set up process by giving Key Mapper Shizuku permission.</string>
+    <string name="expert_mode_shizuku_detected_button_start">Start Shizuku</string>
+    <string name="expert_mode_shizuku_detected_button_request_permission">Request permission</string>
+    <string name="expert_mode_shizuku_detected_button_start_service">Start Expert Mode</string>
+    <string name="expert_mode_set_up_with_key_mapper_title">Set up with Key Mapper</string>
+    <string name="expert_mode_set_up_with_key_mapper_button">Continue</string>
+    <string name="expert_mode_set_up_with_key_mapper_button_incompatible">(Requires Android 11+)</string>
+    <string name="expert_mode_enable_for_all_key_maps_title">Enable Expert Mode for all key maps</string>
+    <string name="expert_mode_enable_for_all_key_maps_text">Key Mapper will use the ADB Shell for remapping</string>
+    <string name="expert_mode_settings_unavailable_text">These settings are unavailable until you acknowledge the warning.</string>
+    <string name="expert_mode_service_started">Expert Mode service is running</string>
+    <string name="expert_mode_stop_service_button">Stop</string>
+    <string name="expert_mode_shell_start_title">Start manually with ADB</string>
+    <string name="expert_mode_shell_start_description">The other methods above are recommended. You must do \'adb shell\' before executing this command.</string>
+    <string name="expert_mode_shell_start_get_command">Get command</string>
+    <string name="expert_mode_shell_start_retry">Retry</string>
+    <string name="expert_mode_shell_start_error">Failed to get command. Please try again.</string>
+    <string name="expert_mode_start_error_dialog_title">Failed to start Expert Mode</string>
+    <string name="expert_mode_start_error_dialog_message">The system bridge could not be started. Please try again or contact the developer at contact@keymapper.app if the problem persists.</string>
+    <string name="expert_mode_shell_start_clipboard_label">System Bridge Start Command</string>
+    <string name="expert_mode_shell_start_copy_content_description">Copy command to clipboard</string>
+
+    <string name="title_pref_expert_mode_auto_start">Auto start and keep alive</string>
+    <string name="summary_pref_expert_mode_auto_start">Expert Mode will start itself whenever you boot your device or it dies unexpectedly.</string>
+    <string name="summary_pref_expert_mode_auto_start_disabled">Expert Mode will start itself whenever you boot your device or it dies unexpectedly. This requires WRITE_SECURE_SETTINGS permission.</string>
+
+    <string name="title_pref_expert_mode_emergency_stop">Remapped power button emergency stop</string>
+    <string name="summary_pref_expert_mode_emergency_stop">If you remapped your power button hold the power button for 10 seconds and release it to stop Expert Mode. Turn this off if your power button is faulty and stops Expert Mode by accident.</string>
+
+    <string name="title_pref_key_event_actions_use_system_bridge">Key event actions</string>
+    <string name="summary_pref_key_event_actions_use_system_bridge">Select how key event actions are performed</string>
+
+    <string name="expert_mode_emergency_tip_title">Emergency tip</string>
+    <string name="expert_mode_emergency_tip_text">If your power button stops working, hold down the power button for 10 seconds and release to disable Expert Mode.</string>
+
+    <string name="expert_mode_setup_wizard_title">Setup wizard</string>
+    <string name="expert_mode_setup_wizard_step_n">Step %d of %d</string>
+    <string name="expert_mode_setup_wizard_use_assistant">Use interactive setup assistant</string>
+    <string name="expert_mode_setup_wizard_use_assistant_description">Automatically interact with settings</string>
+    <string name="expert_mode_setup_wizard_use_assistant_enable_service">Enable accessibility service first</string>
+    <string name="expert_mode_setup_wizard_watch_tutorial_button">Watch tutorial</string>
+    <string name="expert_mode_setup_wizard_enable_accessibility_service_button">Start service</string>
+    <string name="expert_mode_setup_wizard_go_to_settings_button">Go to settings</string>
+    <string name="expert_mode_setup_wizard_start_service_button">Start service</string>
+
+    <string name="expert_mode_setup_wizard_enable_accessibility_service_title">Enable accessibility service</string>
+    <string name="expert_mode_setup_wizard_enable_accessibility_service_description">Key Mapper uses this service to help with setup. It\'s also needed for ordinary key maps.</string>
+
+    <string name="expert_mode_setup_wizard_enable_developer_options_title">Enable developer options</string>
+    <string name="expert_mode_setup_wizard_enable_developer_options_description">Key Mapper needs to use Android Debug Bridge (ADB) so you need to enable developer options.</string>
+
+    <string name="expert_mode_setup_wizard_connect_wifi_title">Connect to a WiFi network</string>
+    <string name="expert_mode_setup_wizard_connect_wifi_description">Key Mapper needs a WiFi network to enable ADB. You do not need an internet connection.\n\nNo WiFi network? Use a hotspot from someone else\'s phone.</string>
+
+    <string name="expert_mode_setup_wizard_enable_wireless_debugging_title">Enable wireless debugging</string>
+    <string name="expert_mode_setup_wizard_enable_wireless_debugging_description">Key Mapper uses wireless debugging to launch its remapping and input service.</string>
+
+    <string name="expert_mode_setup_wizard_pair_wireless_debugging_title">Pair wireless debugging</string>
+    <string name="expert_mode_setup_wizard_pair_wireless_debugging_description">Key Mapper needs to pair with wireless debugging before it can launch its remapping and input service.</string>
+
+    <string name="expert_mode_setup_wizard_start_service_title">Start service</string>
+    <string name="expert_mode_setup_wizard_start_service_description">Key Mapper needs to connect to ADB to start the service.</string>
+
+    <string name="expert_mode_setup_wizard_enable_notification_permission_title">Allow notifications</string>
+    <string name="expert_mode_setup_wizard_enable_notification_permission_description">Key Mapper needs permission to notify you if there are any issues with the set up process.</string>
+    <string name="expert_mode_setup_wizard_enable_notification_permission_button">Give permission</string>
+
+    <string name="expert_mode_setup_wizard_local_network_permission_title">Allow local network access</string>
+    <string name="expert_mode_setup_wizard_local_network_permission_description">Key Mapper needs access to the local network to connect to the ADB service on your device.</string>
+    <string name="expert_mode_setup_wizard_local_network_permission_button">Give permission</string>
+
+    <string name="expert_mode_setup_wizard_disable_samsung_auto_blocker_title">Disable Auto Blocker</string>
+    <string name="expert_mode_setup_wizard_disable_samsung_auto_blocker_description">Samsung Auto Blocker prevents Key Mapper from enabling the features it needs on your device.</string>
+    <string name="expert_mode_setup_wizard_samsung_auto_blocker_warning_title">Not working?</string>
+    <string name="expert_mode_setup_wizard_samsung_auto_blocker_warning_description">Samsung Auto Blocker might be turned on. Turn it off before you continue.</string>
+    <string name="expert_mode_setup_wizard_developer_options_redacted_warning_title">Already enabled?</string>
+    <string name="expert_mode_setup_wizard_developer_options_redacted_warning_description">Some Android 17 devices hide whether developer options are on from apps. If you already turned them on, you can skip this step.</string>
+    <string name="expert_mode_setup_wizard_developer_options_redacted_warning_button">Skip</string>
+
+    <string name="expert_mode_setup_wizard_change_default_usb_configuration_title">Incompatible USB configuration</string>
+    <string name="expert_mode_setup_wizard_change_default_usb_configuration_description">You must select \'No data transfer\' as your default USB configuration so that Expert Mode is not killed every time you lock your device.</string>
+
+    <string name="expert_mode_usb_debugging_security_settings_title">USB debugging security settings disabled</string>
+    <string name="expert_mode_usb_debugging_security_settings_description">You need to enable \"USB debugging security settings\" in Developer options for Expert Mode to work properly. This is mainly required on Xiaomi devices.</string>
+    <string name="expert_mode_usb_debugging_security_settings_button">Open Developer options</string>
+
+    <string name="expert_mode_xiaomi_optimization_title">Reduce app killing</string>
+    <string name="expert_mode_xiaomi_optimization_description">Xiaomi devices (MIUI/HyperOS) aggressively close background apps. Apply a few settings to keep Expert Mode running.</string>
+
+    <string name="xiaomi_optimization_title">Reduce app killing</string>
+    <string name="xiaomi_optimization_hero_text">Xiaomi devices (MIUI/HyperOS) aggressively close background apps and revoke permissions. These settings help keep Expert Mode running. You may need to re-apply them after a system update.</string>
+    <string name="xiaomi_optimization_not_connected">Start Expert Mode to change this setting.</string>
+    <string name="xiaomi_optimization_apply_error">Something went wrong. Make sure Expert Mode is running and try again.</string>
+    <string name="xiaomi_optimization_open_settings_error">Couldn\'t open the settings screen on this device.</string>
+    <string name="xiaomi_optimization_applied">Applied</string>
+
+    <string name="xiaomi_optimization_auto_apply_title">Battery fixes</string>
+    <string name="xiaomi_optimization_auto_apply_description">Whitelists the app from battery optimisation and allows it to run in the background. These are safe to apply.</string>
+    <string name="xiaomi_optimization_auto_apply_button">Apply battery fixes</string>
+
+    <string name="xiaomi_optimization_advanced_title">MIUI optimization</string>
+    <string name="xiaomi_optimization_advanced_warning">Disabling MIUI optimization is the most effective fix, but it can change the behaviour of some MIUI features.</string>
+    <string name="xiaomi_optimization_advanced_switch">Disable MIUI optimization</string>
+    <string name="xiaomi_optimization_advanced_reboot_note">You may need to restart your device for this to fully take effect. Turn it off again to revert.</string>
+
+    <string name="xiaomi_optimization_open_button">Open</string>
+    <string name="xiaomi_optimization_autostart_title">Enable autostart</string>
+    <string name="xiaomi_optimization_autostart_description">Allow the app to start automatically so it can run after your device restarts.</string>
+    <string name="xiaomi_optimization_battery_saver_title">Battery saver</string>
+    <string name="xiaomi_optimization_battery_saver_description">Set the app\'s battery saver to \"No restrictions\" so it isn\'t closed in the background.</string>
+    <string name="xiaomi_optimization_lock_recents_title">Lock the app in recents</string>
+    <string name="xiaomi_optimization_lock_recents_description">Open the recent apps screen, then swipe down on the app\'s card (or long-press it) and tap the padlock. This stops \"clear all\" from closing it.</string>
+
+    <string name="expert_mode_setup_assistant_notification_channel">Setup assistant</string>
+
+    <string name="expert_mode_setup_wizard_complete_title">Expert Mode is running</string>
+    <string name="expert_mode_setup_wizard_complete_text">You can now remap buttons when the screen is off and use more actions.</string>
+
+    <string name="expert_mode_setup_wizard_complete_button">Finish</string>
+
+    <string name="expert_mode_setup_notification_tap_build_number_title">Enable developer options</string>
+    <string name="expert_mode_setup_notification_tap_build_number_text">Tap build number or OS version repeatedly</string>
+
+    <string name="expert_mode_setup_notification_pairing_title">Pairing automatically</string>
+    <string name="expert_mode_setup_notification_pairing_text">Searching for pairing code and port…</string>
+
+    <string name="expert_mode_setup_notification_pairing_button_not_found_title">Unable to find pairing port and code</string>
+    <string name="expert_mode_setup_notification_pairing_button_not_found_text">Tap on the button to pair with pairing code and type the code in here</string>
+
+    <string name="expert_mode_setup_notification_pairing_code_not_interactive_title">Type in the pairing code</string>
+    <string name="expert_mode_setup_notification_pairing_code_not_interactive_text">Tap \"Pair device with pairing code\"</string>
+
+    <string name="expert_mode_setup_notification_start_system_bridge_failed_title">Starting Expert Mode failed</string>
+    <string name="expert_mode_setup_notification_start_system_bridge_failed_text">Tap to set up again. Try ADB pairing and rebooting your phone if it repeatedly fails.</string>
+
+    <string name="expert_mode_setup_notification_auto_start_system_bridge_title">Auto starting Expert Mode</string>
+    <string name="expert_mode_setup_notification_auto_start_system_bridge_root_text">Using root</string>
+    <string name="expert_mode_setup_notification_auto_start_system_bridge_shizuku">Using shizuku</string>
+    <string name="expert_mode_setup_notification_auto_start_system_bridge_adb_text">Using ADB over WiFi</string>
+
+    <string name="expert_mode_setup_notification_system_bridge_started_title">Expert Mode started</string>
+    <string name="expert_mode_setup_notification_system_bridge_started_text">Have fun remapping! ❤️</string>
+
+    <string name="expert_mode_setup_notification_invalid_pairing_code_title">Pairing failed</string>
+    <string name="expert_mode_setup_notification_invalid_pairing_code_text">Keep the pairing code popup on-screen when submitting the pairing code</string>
+    <string name="expert_mode_setup_notification_action_input_pairing_code">Input pairing code</string>
+
+    <string name="expert_mode_info_card_title">What can I do with Expert Mode?</string>
+    <string name="expert_mode_info_card_description">📲 You can remap more buttons, such as your power button.\n⌨️ Use any on-screen keyboard with key code actions.\n⭐️ And use many more actions.</string>
+    <string name="expert_mode_info_card_show_content_description">Show Expert Mode info</string>
+    <string name="expert_mode_info_card_dismiss_content_description">Dismiss</string>
+
+    <string name="system_bridge_died_notification_title">Expert Mode stopped unexpectedly</string>
+    <string name="system_bridge_died_notification_restarting_text">Automatically restarting…</string>
+    <string name="system_bridge_died_notification_not_restarting_text">Not auto restarting because last auto started less than 5 minutes ago. If you\'re not killing the service report the issue to the developer.</string>
+
+    <string name="system_bridge_wifi_disconnected_notification_title">Starting Expert mode failed</string>
+    <string name="system_bridge_wifi_disconnected_notification_text">Your phone must be connected to a WiFi network</string>
+
+    <!-- Trigger Discover Screen -->
+    <string name="trigger_discover_screen_title">Discover</string>
+    <string name="trigger_discover_screen_subtitle">What do you want to remap?</string>
+    <string name="trigger_discover_section_on_device_buttons">On-device buttons</string>
+    <string name="trigger_discover_section_peripherals_gaming">Peripherals</string>
+    <string name="trigger_discover_section_gaming">Gaming</string>
+    <string name="trigger_discover_section_floating_buttons">Floating buttons</string>
+
+    <string name="trigger_discover_shortcut_volume">Volume</string>
+    <string name="trigger_discover_shortcut_assistant">Assistant</string>
+    <string name="trigger_discover_shortcut_power">Power</string>
+    <string name="trigger_discover_shortcut_fingerprint_gesture">Fingerprint gesture</string>
+    <string name="trigger_discover_shortcut_keyboard">Keyboard</string>
+    <string name="trigger_discover_shortcut_mouse">Mouse</string>
+    <string name="trigger_discover_shortcut_gamepad">Gamepad</string>
+    <string name="trigger_discover_shortcut_other">Other</string>
+    <string name="trigger_discover_shortcut_joysticks">Joysticks</string>
+    <string name="trigger_discover_shortcut_triggers">Triggers</string>
+    <string name="trigger_discover_shortcut_dpad">D-pad</string>
+    <string name="trigger_discover_shortcut_mouse_movement">Mouse motion</string>
+    <string name="trigger_discover_shortcut_custom">Custom</string>
+    <string name="trigger_discover_shortcut_notch">Notch</string>
+    <string name="trigger_discover_shortcut_lock_screen">Lock screen</string>
+
+    <string name="trigger_discover_promo_title">Upgrade your experience</string>
+    <string name="trigger_discover_promo_description">Floating buttons are instant shortcuts in any app, game or on your lock screen. Your support keeps Key Mapper alive ❤️</string>
+    <string name="trigger_discover_promo_see_action">See how it works</string>
+    <string name="trigger_discover_promo_dismiss">Dismiss</string>
+    <string name="trigger_discover_promo_unlock">Unlock for just %s</string>
+    <!-- Trigger Discover Screen -->
+
+    <!-- Trigger Setup bottom sheet -->
+    <string name="trigger_setup_volume_title">Volume button</string>
+    <string name="trigger_setup_keyboard_title">Keyboard</string>
+    <string name="trigger_setup_power_title">Power button</string>
+    <string name="trigger_setup_assistant_trigger_title">Assistant trigger</string>
+    <string name="trigger_setup_assistant_trigger_add_on">Assistant trigger add-on</string>
+    <string name="trigger_setup_mouse_title">Mouse button</string>
+    <string name="trigger_setup_gamepad_title">Gamepad button</string>
+    <string name="trigger_setup_other_title">Other button</string>
+    <string name="trigger_setup_fingerprint_reader_title">Fingerprint reader gesture</string>
+    <string name="trigger_setup_no_trigger_detected_title">No trigger detected</string>
+    <string name="trigger_setup_add_trigger_button">Tap to add trigger</string>
+    <string name="trigger_setup_requirements_not_met_button">Requirements not met</string>
+    <string name="trigger_setup_get_help_button">Get help</string>
+    <string name="trigger_setup_status_can_not_remap">You cannot remap this button</string>
+    <string name="trigger_setup_status_can_not_use_feature">You cannot use this feature</string>
+    <string name="trigger_setup_status_might_remap_button">You might be able to remap this button</string>
+    <string name="trigger_setup_status_might_remap_device">You might be able to remap this device</string>
+    <string name="trigger_setup_status_might_use_feature">You might be able to use this feature</string>
+    <string name="trigger_setup_status_remap_button_possible">You can remap this button</string>
+    <string name="trigger_setup_status_remap_device_possible">You can remap this device</string>
+    <string name="trigger_setup_status_feature_possible">You can use this feature</string>
+    <string name="trigger_setup_screen_off_option">Remap when the screen is off</string>
+    <string name="trigger_setup_screen_off_option_keyboard">Remap when the screen is off</string>
+    <string name="trigger_setup_options_title">Options</string>
+    <string name="trigger_setup_requirements_title">Requirements</string>
+    <string name="trigger_setup_not_detected_information">If your buttons still cannot be detected, please join our Discord server and let us know. We will do our best to help you remap your buttons.</string>
+    <string name="trigger_setup_get_help_information">If your buttons cannot be detected please join our Discord server and let us know. We will do our best to help you remap your buttons.</string>
+    <string name="trigger_setup_information_title">Information</string>
+    <string name="trigger_setup_accessibility_service_title">Accessibility service</string>
+    <string name="trigger_setup_accessibility_service_enable_button">Enable</string>
+    <string name="trigger_setup_accessibility_service_running_button">Running</string>
+    <string name="trigger_setup_purchased_button">Purchased</string>
+    <string name="trigger_setup_expert_mode_title">Expert Mode</string>
+    <string name="trigger_setup_expert_mode_enable_button">Enable for free</string>
+    <string name="trigger_setup_expert_mode_running_button">Running</string>
+    <string name="trigger_setup_expert_mode_unsupported">Not available on this Android version</string>
+    <string name="trigger_setup_assistant_information">If your device assistant is triggered by a hardware button, it might be possible to remap it for free with Expert Mode. Try choosing \'Other\' from the trigger page and follow the instructions.</string>
+    <string name="trigger_setup_assistant_requirements_met_info">This trigger requires some set up that varies per device. Please\ </string>
+    <string name="trigger_setup_assistant_read_instructions_link">read the instructions</string>
+    <string name="trigger_setup_assistant_read_instructions_button">Read instructions</string>
+    <string name="trigger_setup_assistant_select_type_button">Select trigger type</string>
+    <string name="trigger_setup_power_information">If your device assistant is triggered by the power button, it might be possible to remap the assistant instead, meaning you don\'t need to use Expert Mode. Try choosing \'Assistant\' from the trigger page and follow the instructions.</string>
+    <string name="trigger_setup_gamepad_type_dpad">D-Pad button</string>
+    <string name="trigger_setup_gamepad_type_simple_buttons">Other simple buttons</string>
+    <string name="trigger_setup_gamepad_information_dpad">You will not be able to use your normal on-screen keyboard when remapping DPAD buttons.</string>
+    <string name="trigger_setup_input_method_title">Key Mapper input method</string>
+    <string name="trigger_setup_input_method_enable_button">Enable</string>
+    <string name="trigger_setup_input_method_choose_button">Choose</string>
+    <string name="trigger_setup_input_method_running_button">Running</string>
+    <!-- Trigger Setup bottom sheet -->
+
+    <!--  fix key event action bottom sheet  -->
+    <string name="fix_key_event_action_title">Fix key event action</string>
+    <string name="fix_key_event_action_text">There are extra steps to use this action. Select which method you want to use:</string>
+    <string name="fix_key_event_action_input_method_title">Key Mapper input method</string>
+    <string name="fix_key_event_action_input_method_text">No on-screen keyboard</string>
+    <string name="fix_key_event_action_expert_mode_text_1">Can use your normal on-screen keyboard at all times</string>
+    <string name="fix_key_event_action_expert_mode_text_2">Better compatibility with apps and games</string>
+    <string name="fix_key_event_action_enable_input_method_button">Enable Key Mapper input method</string>
+    <string name="fix_key_event_action_use_input_method_button">Use Key Mapper input method</string>
+    <string name="fix_key_event_action_auto_switch_ime_text">Automatically switch to normal on-screen keyboard when typing</string>
+    <string name="fix_key_event_action_change_in_settings_caption">You can always change this in Settings</string>
+    <string name="fix_key_event_action_setup_title">Setup</string>
+    <string name="fix_key_event_action_options_title">Options</string>
+
+    <string name="button_test_sms">Test SMS</string>
+    <string name="test_sms_result_ok">Sent successfully!</string>
+    <string name="warning_sms_charges">Sending SMS may incur carrier or roaming charges. Key Mapper developers are not liable for any costs.</string>
+    <string name="hint_shell_command_description">Description</string>
+    <string name="hint_shell_command_timeout">Timeout</string>
+
+    <!-- Floating buttons review card -->
+    <string name="floating_buttons_review_card_title">Are you enjoying floating buttons?</string>
+    <string name="floating_buttons_review_card_message">We would love to know! Please consider leaving a review on Google Play to help others discover this feature. ❤️</string>
+    <string name="floating_buttons_review_card_dismiss">Dismiss</string>
+    <string name="error_write_evdev_event_failed">Write evdev event failed</string>
+    <string name="dialog_title_bug_report">Report bug</string>
+    <string name="dialog_message_bug_report">We would prefer it if you report your bug to the Discord server so other users can help you. Otherwise, you can email us at contact@keymapper.app.</string>
+    <string name="dialog_bug_report_discord_button">Open Discord</string>
+    <string name="dialog_bug_report_email_button">Email us</string>
+
+    <string name="dialog_title_disable_auto_switch_ime">Disable auto-switch keyboard?</string>
+    <string name="dialog_message_disable_auto_switch_ime">Choosing a keyboard here will disable the automatic keyboard switching feature. You can re-enable it in Settings.</string>
+
+    <!-- Code blocks -->
+    <string name="code_block_copy">Copy</string>
+    <string name="code_block_copy_content_description">Copy %s</string>
+
+    <!-- Key map options screen -->
+    <string name="key_map_options_header_information">Information</string>
+    <string name="key_map_options_header_screen_off">Screen off detection</string>
+    <string name="key_map_options_header_feedback">Feedback</string>
+    <string name="key_map_options_header_timing">Timing</string>
+    <string name="key_map_options_header_integration">Integration with other apps</string>
+    <string name="key_map_options_key_map_id">Key map ID</string>
+    <string name="key_map_options_screen_off_title">Detect trigger when the screen is off</string>
+    <string name="key_map_options_vibrate_summary">This key map will vibrate when triggered</string>
+    <string name="key_map_options_show_toast_summary">Some text will display on the screen when this key map is triggered</string>
+    <string name="key_map_options_trigger_by_intent_title">Trigger by intent</string>
+    <string name="key_map_options_enable_by_intent_title">Enable/disable by intent</string>
+    <string name="key_map_options_intent_summary">Use key maps with Tasker, Automate, etc.</string>
+    <string name="key_map_options_create_shortcut_title">Create app shortcut</string>
+    <string name="key_map_options_create_shortcut_summary">Use key maps with other apps</string>
+    <string name="key_map_options_create_shortcut_summary_unsupported">Your launcher doesn\'t support creating shortcuts so you must create it manually</string>
+
+    <!-- Intent setup screens -->
+    <string name="intent_screen_trigger_message">Any app that can send an intent, such as Tasker or Automate, can trigger this key map. Send a broadcast to Key Mapper with these settings. The intent MUST name the receiver below because Android does not deliver implicit broadcasts to other apps.</string>
+    <string name="intent_screen_enable_message">Any app that can send an intent, such as Tasker or Automate, can turn this key map on and off without opening Key Mapper. Send a broadcast to Key Mapper with these settings.</string>
+    <string name="intent_screen_label_package">Package</string>
+    <string name="intent_screen_label_class">Class</string>
+    <string name="intent_screen_label_action">Action</string>
+    <string name="intent_screen_label_action_enable">Turn on</string>
+    <string name="intent_screen_label_action_disable">Turn off</string>
+    <string name="intent_screen_label_action_toggle">Toggle on/off</string>
+    <string name="intent_screen_label_extra_name">String extra name</string>
+    <string name="intent_screen_label_extra_value">String extra value (this key map)</string>
+    <string name="intent_screen_target_explanation">Target a broadcast receiver with the following</string>
+    <string name="intent_screen_action_explanation">Pick the one action you want to send</string>
+    <string name="intent_screen_extras_explanation">Specify this key map with the following extra</string>
+    <string name="intent_screen_adb_title">Test it with ADB</string>
+    <string name="intent_screen_label_command">Command</string>
+    <string name="intent_screen_adb_explanation">Run this from a computer to check your setup before building it in another app.</string>
+    <string name="intent_screen_clipboard_label">Key Mapper intent</string>
+
+    <string name="intent_screen_pause_resume_message">Any app that can send an intent, such as Tasker or Automate, can pause, resume, or toggle all key maps without opening Key Mapper. Send a broadcast to Key Mapper with these settings.</string>
+    <string name="intent_screen_tab_pause">Pause</string>
+    <string name="intent_screen_tab_resume">Resume</string>
+    <string name="intent_screen_tab_toggle">Toggle</string>
+    <string name="intent_screen_listen_title">Listen for changes</string>
+    <string name="intent_screen_listen_explanation">Register a broadcast receiver for this action to keep track of whether key maps are paused. Key Mapper sends it whenever they are paused or resumed, each time Key Mapper starts, and when its accessibility service starts. The extra is true when key maps are paused.</string>
+    <string name="intent_screen_label_extra_name_boolean">Boolean extra name</string>
+
+    <string name="enable_disable_group_by_intent_title">Enable/disable group by intent</string>
+    <string name="intent_screen_enable_group_message">Any app that can send an intent, such as Tasker or Automate, can turn a group on and off without opening Key Mapper. Send a broadcast to Key Mapper with these settings.</string>
+    <string name="intent_screen_extras_explanation_group">Specify this group with the following extra</string>
+    <string name="intent_screen_label_extra_value_group">String extra value</string>
+    <string name="intent_screen_select_group_hint">Select a group above to see its ID and the ready-made command.</string>
+    <string name="select_group_by_intent_title">Select a group</string>
+    <string name="select_group_by_intent_summary">Choose which group this intent controls</string>
+
+</resources>
