@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/editMappingName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/field_name"
+            android:inputType="text" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btnRecordKey"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_record_key" />
+
+            <TextView
+                android:id="@+id/textRecordStatus"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:paddingStart="8dp"
+                android:text=""
+                android:textColor="#D84315" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="keyCode: "
+                android:layout_gravity="center_vertical" />
+
+            <EditText
+                android:id="@+id/editKeyCode"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:inputType="numberSigned"
+                android:text="0" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="scanCode: "
+                android:layout_gravity="center_vertical" />
+
+            <EditText
+                android:id="@+id/editScanCode"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:inputType="numberSigned"
+                android:text="0" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textKeyLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="キー表示: -"
+            android:textSize="12sp"
+            android:paddingTop="2dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp"
+            android:background="#33000000" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="タッチ座標（基準画面 px）"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="X:" />
+
+            <EditText
+                android:id="@+id/editX"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:text="0" />
+
+            <Button
+                android:id="@+id/btnXMinus10"
+                android:layout_width="52dp"
+                android:layout_height="wrap_content"
+                android:text="-10" />
+
+            <Button
+                android:id="@+id/btnXMinus1"
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:text="-1" />
+
+            <Button
+                android:id="@+id/btnXPlus1"
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:text="+1" />
+
+            <Button
+                android:id="@+id/btnXPlus10"
+                android:layout_width="52dp"
+                android:layout_height="wrap_content"
+                android:text="+10" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Y:" />
+
+            <EditText
+                android:id="@+id/editY"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:text="0" />
+
+            <Button
+                android:id="@+id/btnYMinus10"
+                android:layout_width="52dp"
+                android:layout_height="wrap_content"
+                android:text="-10" />
+
+            <Button
+                android:id="@+id/btnYMinus1"
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:text="-1" />
+
+            <Button
+                android:id="@+id/btnYPlus1"
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:text="+1" />
+
+            <Button
+                android:id="@+id/btnYPlus10"
+                android:layout_width="52dp"
+                android:layout_height="wrap_content"
+                android:text="+10" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnPickFromScreenshot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/btn_pick_from_screenshot" />
+
+    </LinearLayout>
+</ScrollView>

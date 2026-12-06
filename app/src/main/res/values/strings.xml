@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">TouchToKeyboard</string>
+    <string name="accessibility_service_description">物理USBキーボードのキー入力を、指定した対象アプリ上の画面タッチに変換します。対象アプリが前面のときだけ動作し、それ以外では通常入力を妨げません。</string>
+
+    <string name="status_accessibility_on">アクセシビリティ: ON（有効）</string>
+    <string name="status_accessibility_off">アクセシビリティ: OFF（無効）- タップして設定を開く</string>
+    <string name="status_overlay_not_required">オーバーレイ権限: 不要（通常動作はAccessibilityのみ）</string>
+
+    <string name="btn_open_accessibility">アクセシビリティ設定を開く</string>
+    <string name="btn_pick_target_app">対象アプリを選択</string>
+    <string name="btn_add_mapping">マッピングを追加</string>
+    <string name="btn_import_root">ルートからインポート</string>
+    <string name="btn_export_root">ルートへエクスポート</string>
+    <string name="btn_import_saf">ファイルを選んでインポート(SAF)</string>
+    <string name="btn_export_saf">ファイルへエクスポート(SAF)</string>
+    <string name="btn_pick_screenshot">スクショ画像を選ぶ</string>
+    <string name="btn_overlay_edit">オーバーレイで位置合わせ（任意）</string>
+
+    <string name="label_target_app">対象アプリ（前面時のみ有効）</string>
+    <string name="label_mappings">キー割り当て一覧</string>
+    <string name="label_screen_size">基準画面サイズ（横x縦 px）</string>
+    <string name="label_root_hint">ルート直下の preset JSON / 画像を検出します（/sdcard/ と アプリ外部ストレージ直下）</string>
+
+    <string name="dialog_edit_title">キー割り当ての編集</string>
+    <string name="dialog_add_title">キー割り当ての追加</string>
+    <string name="field_name">名前（例: アクセル）</string>
+    <string name="field_key_code">keyCode</string>
+    <string name="field_scan_code">scanCode</string>
+    <string name="field_x">X (px)</string>
+    <string name="field_y">Y (px)</string>
+    <string name="btn_record_key">キーを録音（Record）</string>
+    <string name="btn_recording">キー入力待ち... 押してください</string>
+    <string name="btn_pick_from_screenshot">スクショから座標を選ぶ</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_cancel">キャンセル</string>
+    <string name="btn_delete">削除</string>
+    <string name="btn_test_tap">座標を確認（プレビュー）</string>
+
+    <string name="msg_saved">保存しました</string>
+    <string name="msg_exported">エクスポートしました</string>
+    <string name="msg_imported">インポートしました</string>
+    <string name="msg_no_preset_found">ルート直下に keymap_preset.json が見つかりません</string>
+    <string name="msg_storage_permission_needed">/sdcard直下の読み書きにはストレージ権限が必要です</string>
+    <string name="msg_overlay_permission_needed">オーバーレイ編集には「他のアプリの上に表示」権限が必要です（この機能を使うときだけ許可してください）</string>
+    <string name="msg_select_screenshot_first">先にスクリーンショット画像を選択してください</string>
+    <string name="msg_record_prompt">物理USBキーボードのキーを1つ押してください…</string>
+    <string name="msg_key_recorded">キーを記録しました</string>
+
+    <string name="picker_title">座標をタップで選択（基準解像度に換算）</string>
+    <string name="picker_confirm">この座標で決定</string>
+    <string name="picker_cancel">キャンセル</string>
+
+    <string name="overlay_saved">座標を保存してオーバーレイを閉じました</string>
+    <string name="overlay_close">閉じる</string>
+    <string name="overlay_save">保存して閉じる</string>
+    <string name="overlay_hint">ドラッグで移動。保存後はオーバーレイは完全に破棄されます。</string>
+
+    <string name="no_target_selected">（未選択：すべてのアプリで無効）</string>
+    <string name="enabled">有効</string>
+    <string name="disabled">無効</string>
+</resources>
