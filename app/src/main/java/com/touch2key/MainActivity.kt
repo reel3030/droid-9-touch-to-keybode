@@ -91,9 +91,7 @@ class MainActivity : AppCompatActivity() {
         val (x, y) = point
         AlertDialog.Builder(this)
             .setTitle("オーバーレイ座標を受け取りました")
-            .setMessage("X=$x, Y=$y
-
-この座標で新しいマッピングを作成しますか？")
+            .setMessage("X=$x, Y=$y\n\nこの座標で新しいマッピングを作成しますか？")
             .setPositiveButton("作成する") { _, _ ->
                 openEditDialogWithInitial(null, KeyMapping(name = "オーバーレイ配置", x = x, y = y))
             }
