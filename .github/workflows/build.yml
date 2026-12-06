@@ -21,8 +21,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build-debug:
-    name: Build debug APK
+  build-apks:
+    name: Build debug and release APKs
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -50,13 +50,21 @@ jobs:
           gradle-version: '7.6.4'
           cache-provider: basic
 
-      - name: Build debug APK
-        run: gradle --no-daemon --stacktrace assembleDebug
+      - name: Build debug and release APKs
+        run: gradle --no-daemon --stacktrace assembleDebug assembleRelease
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
         with:
           name: TouchToKeyboard-debug
           path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Upload release APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: TouchToKeyboard-release
+          path: app/build/outputs/apk/release/*.apk
           if-no-files-found: error
           retention-days: 14

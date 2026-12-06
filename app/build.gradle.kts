@@ -22,6 +22,10 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+            // CI/local release builds use the debug signing key so the APK is
+            // directly installable from the Actions artifact.
+            // Replace this with a real release keystore before store distribution.
+            signingConfig = signingConfigs.getByName("debug")
         }
         debug {
             isMinifyEnabled = false
